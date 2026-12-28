@@ -45,13 +45,15 @@
         <img class="brand-logo" src="artmind-logo.png" alt="ArtMind Games logo" />
         <span class="brand-sub">Games</span>
       </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#features">Features</a>
-        <a href="#cloud-save">Cloud Save</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Support</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms</a>
+
+      <nav id="main-nav" class="nav" aria-label="Main navigation">
+        <a href="#games" data-i18n="nav_games">Games</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#updates" data-i18n="nav_updates">Updates</a>
+        <a href="#cloud-save" data-i18n="nav_cloud">Cloud Save</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="#contact" data-i18n="nav_support">Support</a>
+        <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
         <a
           class="nav-discord"
           href="https://discord.gg/FdktCCqcqU"
@@ -69,6 +71,30 @@
           Google Play
         </a>
       </nav>
+
+      <div class="header-right">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true" title="English">EN</button>
+          <button type="button" class="lang-btn" data-lang="uk" aria-pressed="false" title="Українська">UK</button>
+          <button type="button" class="lang-btn" data-lang="fil" aria-pressed="false" title="Filipino">FIL</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" title="Español">ES</button>
+        </div>
+
+        <button
+          id="nav-toggle"
+          type="button"
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -78,13 +104,13 @@
         <div>
           <span class="eyebrow">
             <span class="eyebrow-dot" aria-hidden="true"></span>
-            ArtMind Games • Official App Home Page
+            <span data-i18n="hero_eyebrow">ArtMind Games • Official App Home Page</span>
           </span>
           <h1>
             Pickleball Rivals<br />
             <span class="text-gradient">3D Sports!</span>
           </h1>
-          <p class="hero-lead">
+          <p class="hero-lead" data-i18n-html="hero_lead">
             <strong>Pickleball Rivals</strong> is a mobile 3D sports game crafted by
             <strong>ArtMind Games</strong>. Step onto the court for fast-paced 1v1 pickleball
             matches with realistic ball and paddle physics, authentic Kitchen Zone rules,
@@ -101,7 +127,7 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M3.6 2.3c-.3.3-.6.9-.6 1.6v16.2c0 .7.3 1.3.6 1.6l.1.1 9.1-9.1v-.2L3.7 2.2l-.1.1zm12.2 12.4-3-3v-.4l3-3 .1.1 3.6 2c1 .6 1 1.6 0 2.2l-3.6 2-.1.1zm-3.1-3.2L4.6 19.6c.4.4 1.1.4 1.8 0l9.5-5.4-3.2-2.7zm0-3L15.9 5.8 6.4.4C5.7 0 5 0 4.6.4l8.1 8.1z" />
               </svg>
-              Get it on Google Play
+              <span data-i18n="cta_play">Get it on Google Play</span>
             </a>
             <a
               class="btn btn-discord"
@@ -112,9 +138,9 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.61 1.25a18.27 18.27 0 0 0-5.48 0 12.64 12.64 0 0 0-.62-1.25.08.08 0 0 0-.08-.04A19.74 19.74 0 0 0 3.67 4.37a.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 5.99 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.22-2a.08.08 0 0 0-.04-.11 13.11 13.11 0 0 1-1.87-.89.08.08 0 0 1-.01-.13c.13-.09.25-.19.37-.29a.07.07 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.07.07 0 0 1 .08.01c.12.1.25.2.37.29a.08.08 0 0 1-.01.13c-.6.35-1.22.65-1.87.89a.08.08 0 0 0-.04.11c.36.7.77 1.37 1.22 2a.08.08 0 0 0 .08.03 19.84 19.84 0 0 0 6-3.03.08.08 0 0 0 .03-.06c.5-5.18-.84-9.68-3.55-13.66a.06.06 0 0 0-.03-.03zM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.96 2.42-2.16 2.42zm7.97 0c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42z" />
               </svg>
-              Join Discord
+              <span data-i18n="cta_discord">Join Discord</span>
             </a>
-            <a class="btn btn-secondary" href="privacy-policy.html">
+            <a class="btn btn-secondary" href="privacy-policy.html" data-i18n="cta_privacy">
               Privacy Policy
             </a>
           </div>
@@ -124,19 +150,19 @@
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12"></polyline>
               </svg>
-              Android • Free to Play
+              <span data-i18n="trust_1">Android • Free to Play</span>
             </span>
             <span class="trust-item">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12"></polyline>
               </svg>
-              1v1 3D Pickleball
+              <span data-i18n="trust_2">1v1 3D Pickleball</span>
             </span>
             <span class="trust-item">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12"></polyline>
               </svg>
-              Google Play Cloud Save
+              <span data-i18n="trust_3">Google Play Cloud Save</span>
             </span>
           </div>
         </div>
@@ -152,24 +178,38 @@
             />
           </div>
           <h2>Pickleball Rivals - 3D Sports!</h2>
-          <p class="game-meta">Published by ArtMind Games</p>
+          <p class="game-meta" data-i18n="card_published">Published by ArtMind Games</p>
 
           <div class="spec-grid">
             <div class="spec-pill">
-              <strong>Gameplay</strong>
-              1v1 3D Matches
+              <strong data-i18n="spec_1_label">Gameplay</strong>
+              <span data-i18n="spec_1_val">1v1 3D Matches</span>
             </div>
             <div class="spec-pill">
-              <strong>Rules</strong>
-              Kitchen Zone
+              <strong data-i18n="spec_2_label">Rules</strong>
+              <span data-i18n="spec_2_val">Kitchen Zone</span>
             </div>
             <div class="spec-pill">
-              <strong>Gear</strong>
-              Custom Paddles
+              <strong data-i18n="spec_3_label">Gear</strong>
+              <span data-i18n="spec_3_val">Custom Paddles</span>
             </div>
             <div class="spec-pill">
-              <strong>Progress</strong>
-              Cloud Saves
+              <strong data-i18n="spec_4_label">Progress</strong>
+              <span data-i18n="spec_4_val">Cloud Saves</span>
+            </div>
+          </div>
+
+          <div class="qr-block">
+            <img
+              class="qr-code-img"
+              src="qr-google-play.svg"
+              alt="QR code to download Pickleball Rivals - 3D Sports! on Google Play"
+              width="86"
+              height="86"
+            />
+            <div class="qr-copy">
+              <strong data-i18n="qr_title">Scan to play on Android</strong>
+              <span data-i18n="qr_desc">Point your phone camera to open Pickleball Rivals directly on Google Play.</span>
             </div>
           </div>
 
@@ -178,12 +218,86 @@
       </div>
     </section>
 
-    <section id="features" class="section">
+    <section id="games" class="section" data-reveal>
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Built for Mobile Sports</span>
-          <h2>Fast Rallies. Authentic Pickleball.</h2>
-          <p>
+          <span class="section-kicker" data-i18n="games_kicker">Our Games</span>
+          <h2 data-i18n="games_title">Studio Portfolio</h2>
+          <p data-i18n="games_lead">
+            Built from the ground up for quick sessions, crisp 3D feel, and rewarding competition.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="portfolio-card portfolio-card--live">
+            <div>
+              <div class="portfolio-head" style="margin-bottom: 16px;">
+                <div class="portfolio-thumb">
+                  <img src="pickleball-icon.png" alt="Pickleball Rivals icon" width="72" height="72" />
+                </div>
+                <div>
+                  <span class="status-tag status-tag--live">
+                    <span class="eyebrow-dot" aria-hidden="true"></span>
+                    <span data-i18n="game1_status">Available Now</span>
+                  </span>
+                  <h3>Pickleball Rivals - 3D Sports!</h3>
+                </div>
+              </div>
+              <p data-i18n="game1_desc">
+                Master spin, dinks, smashes, and Kitchen Zone play in head-to-head 3D pickleball
+                matches across global arenas.
+              </p>
+            </div>
+            <div class="btn-row" style="margin-bottom: 0;">
+              <a
+                class="btn btn-primary"
+                href="https://play.google.com/store/apps/details?id=com.ArtMindGames.Pickleball&amp;hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="game1_cta"
+              >
+                Play on Google Play
+              </a>
+            </div>
+          </article>
+
+          <article class="portfolio-card portfolio-card--mystery" aria-label="Upcoming secret project">
+            <div>
+              <div class="portfolio-head" style="margin-bottom: 16px;">
+                <div class="mystery-emblem" aria-hidden="true">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
+                <div>
+                  <span class="status-tag status-tag--mystery" data-i18n="game2_status">In Development</span>
+                  <h3 data-i18n="game2_title">Project #02 — Top Secret</h3>
+                </div>
+              </div>
+              <p data-i18n="game2_desc">
+                Something new is quietly taking shape inside the ArtMind Games studio. New
+                mechanics, fresh energy — details stay under wraps for now.
+              </p>
+            </div>
+            <div class="mystery-bars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span data-i18n="game2_tag">Coming Soon • Stay Tuned</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section section-alt" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="feat_kicker">Built for Mobile Sports</span>
+          <h2 data-i18n="feat_title">Fast Rallies. Authentic Pickleball.</h2>
+          <p data-i18n="feat_lead">
             Designed for both quick casual rallies and competitive league matches, Pickleball
             Rivals brings responsive touch controls and crisp 3D courts to Android.
           </p>
@@ -199,8 +313,8 @@
                 <circle cx="12" cy="14.5" r="1"></circle>
               </svg>
             </div>
-            <h3>Authentic 1v1 Pickleball Action</h3>
-            <p>
+            <h3 data-i18n="feat1_title">Authentic 1v1 Pickleball Action</h3>
+            <p data-i18n="feat1_desc">
               Compete in dynamic head-to-head matches featuring realistic ball trajectories,
               spin, dinks, smashes, and true-to-sport Kitchen Zone (non-volley zone) rules.
             </p>
@@ -212,8 +326,8 @@
                 <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
               </svg>
             </div>
-            <h3>Unlockable Paddles &amp; Gear</h3>
-            <p>
+            <h3 data-i18n="feat2_title">Unlockable Paddles &amp; Gear</h3>
+            <p data-i18n="feat2_desc">
               Collect and upgrade specialized pickleball paddles and equipment to match your
               playstyle and gain an edge against tougher opponents.
             </p>
@@ -230,8 +344,8 @@
                 <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
               </svg>
             </div>
-            <h3>World Tour &amp; League Progression</h3>
-            <p>
+            <h3 data-i18n="feat3_title">World Tour &amp; League Progression</h3>
+            <p data-i18n="feat3_desc">
               Play across vibrant global arenas, defeat skilled rivals, earn rewards, and
               climb the competitive league ladder.
             </p>
@@ -244,8 +358,8 @@
                 <line x1="12" y1="18" x2="12.01" y2="18"></line>
               </svg>
             </div>
-            <h3>Intuitive Mobile Controls</h3>
-            <p>
+            <h3 data-i18n="feat4_title">Intuitive Mobile Controls</h3>
+            <p data-i18n="feat4_desc">
               Smooth touch and swipe controls make every serve, volley, and lob easy to learn
               and rewarding to master on Android smartphones and tablets.
             </p>
@@ -254,12 +368,62 @@
       </div>
     </section>
 
-    <section id="cloud-save" class="section section-alt">
+    <section id="updates" class="section" data-reveal>
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Player Data Transparency</span>
-          <h2>Cloud Saves &amp; Google Play Games</h2>
-          <p>
+          <span class="section-kicker" data-i18n="upd_kicker">What's New</span>
+          <h2 data-i18n="upd_title">Recent Game Updates</h2>
+          <p data-i18n="upd_lead">
+            We regularly ship improvements, balance tweaks, and new features based on player feedback.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="update-card">
+            <div class="update-top">
+              <span class="update-badge" data-i18n="upd1_badge">Latest</span>
+              <span class="update-tag" data-i18n="upd1_cat">Cloud Save</span>
+            </div>
+            <h3 data-i18n="upd1_title">Google Play Games Cloud Saves</h3>
+            <p data-i18n="upd1_desc">
+              Link your Google Play Games account in Settings to back up your career progress,
+              paddles, and upgrades and restore them on any Android device.
+            </p>
+          </article>
+
+          <article class="update-card">
+            <div class="update-top">
+              <span class="update-badge update-badge--gold" data-i18n="upd2_badge">Gear</span>
+              <span class="update-tag" data-i18n="upd2_cat">Progression</span>
+            </div>
+            <h3 data-i18n="upd2_title">Upgradable Paddles &amp; League Rewards</h3>
+            <p data-i18n="upd2_desc">
+              Expanded paddle upgrades and league milestone rewards so every match pushes your
+              playstyle and stats further.
+            </p>
+          </article>
+
+          <article class="update-card">
+            <div class="update-top">
+              <span class="update-badge update-badge--cyan" data-i18n="upd3_badge">Polish</span>
+              <span class="update-tag" data-i18n="upd3_cat">Performance</span>
+            </div>
+            <h3 data-i18n="upd3_title">Smoother Court Physics &amp; Controls</h3>
+            <p data-i18n="upd3_desc">
+              Refined swipe response, ball bounce feel near the Kitchen Zone, and frame-rate
+              stability across a wide range of Android devices.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cloud-save" class="section section-alt" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="cloud_kicker">Player Data Transparency</span>
+          <h2 data-i18n="cloud_title">Cloud Saves &amp; Google Play Games</h2>
+          <p data-i18n-html="cloud_lead">
             Transparency matters to ArtMind Games. Here is how
             <strong>Pickleball Rivals - 3D Sports!</strong> uses optional Google Play Games
             integration to keep your progress safe across devices.
@@ -272,19 +436,19 @@
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
               </svg>
-              Cloud Saves via Google Play Games Services
+              <span data-i18n="cloud_box_title">Cloud Saves via Google Play Games Services</span>
             </h3>
-            <p>
+            <p data-i18n-html="cloud_box_p1">
               When you choose to connect your Google account in
               <strong>Pickleball Rivals</strong>, Google Play Games Services (including the
               app-specific <code>drive.appdata</code> container) is used strictly to:
             </p>
             <ul>
-              <li>Authenticate your player profile securely through Google Play Games.</li>
-              <li>Save and synchronize your game progress (career progress, unlocked paddles, gear, and settings) to the cloud.</li>
-              <li>Restore your progress seamlessly if you switch devices or reinstall the game.</li>
+              <li data-i18n="cloud_li1">Authenticate your player profile securely through Google Play Games.</li>
+              <li data-i18n="cloud_li2">Save and synchronize your game progress (career progress, unlocked paddles, gear, and settings) to the cloud.</li>
+              <li data-i18n="cloud_li3">Restore your progress seamlessly if you switch devices or reinstall the game.</li>
             </ul>
-            <p style="margin-top: 14px; margin-bottom: 0;">
+            <p style="margin-top: 14px; margin-bottom: 0;" data-i18n-html="cloud_box_p2">
               We do <strong>not</strong> sell your Google account information and do not share
               Google account data with advertising networks. Full details on Google user data,
               third-party SDKs (Unity LevelPlay, AppMetrica, Firebase), and data deletion are
@@ -292,26 +456,26 @@
             </p>
           </div>
           <div class="highlight-actions">
-            <a class="btn btn-primary" href="privacy-policy.html">Read Privacy Policy</a>
-            <a class="btn btn-secondary" href="privacy-policy.html#data-deletion">Data Deletion</a>
-            <a class="btn btn-secondary" href="terms.html">Terms of Service</a>
+            <a class="btn btn-primary" href="privacy-policy.html" data-i18n="cloud_btn1">Read Privacy Policy</a>
+            <a class="btn btn-secondary" href="privacy-policy.html#data-deletion" data-i18n="cloud_btn2">Data Deletion</a>
+            <a class="btn btn-secondary" href="terms.html" data-i18n="cloud_btn3">Terms of Service</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="faq" class="section">
+    <section id="faq" class="section" data-reveal>
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Player Help</span>
-          <h2>Frequently Asked Questions</h2>
-          <p>Quick answers on cloud saves, progress recovery, privacy, and support.</p>
+          <span class="section-kicker" data-i18n="faq_kicker">Player Help</span>
+          <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
+          <p data-i18n="faq_lead">Quick answers on cloud saves, progress recovery, privacy, and support.</p>
         </div>
 
         <div class="faq-list">
           <details class="faq-item" open>
             <summary>
-              <span>How do I save my progress to the cloud?</span>
+              <span data-i18n="faq1_q">How do I save my progress to the cloud?</span>
               <span class="faq-chevron" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -319,7 +483,7 @@
               </span>
             </summary>
             <div class="faq-body">
-              <p>
+              <p data-i18n-html="faq1_a">
                 Open <strong>Settings</strong> inside <strong>Pickleball Rivals</strong> and
                 connect your Google Play Games account. Once linked, your career rank, unlocked
                 paddles, gear upgrades, and settings are backed up automatically to your private
@@ -330,7 +494,7 @@
 
           <details class="faq-item">
             <summary>
-              <span>How do I restore my progress on a new Android phone?</span>
+              <span data-i18n="faq2_q">How do I restore my progress on a new Android phone?</span>
               <span class="faq-chevron" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -338,7 +502,7 @@
               </span>
             </summary>
             <div class="faq-body">
-              <p>
+              <p data-i18n-html="faq2_a">
                 Install <strong>Pickleball Rivals - 3D Sports!</strong> from Google Play on your
                 new device and connect the same Google Play Games account in
                 <strong>Settings</strong>. Your cloud save will sync back automatically.
@@ -348,7 +512,7 @@
 
           <details class="faq-item">
             <summary>
-              <span>Do I need a Google account to play?</span>
+              <span data-i18n="faq3_q">Do I need a Google account to play?</span>
               <span class="faq-chevron" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -356,7 +520,7 @@
               </span>
             </summary>
             <div class="faq-body">
-              <p>
+              <p data-i18n-html="faq3_a">
                 No! You can play right away without connecting any account — your progress is
                 always saved locally on your device. Connecting Google Play Games is optional
                 and recommended if you want cloud backup across devices.
@@ -366,7 +530,7 @@
 
           <details class="faq-item">
             <summary>
-              <span>How do I manage ad privacy or request data deletion?</span>
+              <span data-i18n="faq4_q">How do I manage ad privacy or request data deletion?</span>
               <span class="faq-chevron" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -374,7 +538,7 @@
               </span>
             </summary>
             <div class="faq-body">
-              <p>
+              <p data-i18n-html="faq4_a">
                 In regions where consent applies, open <strong>Settings &rarr; Privacy options</strong>
                 inside the game to review or update your choices. You can also revoke Google Play
                 Games access or request full data deletion anytime by following our
@@ -385,7 +549,7 @@
 
           <details class="faq-item">
             <summary>
-              <span>Found a bug or have feedback for the team?</span>
+              <span data-i18n="faq5_q">Found a bug or have feedback for the team?</span>
               <span class="faq-chevron" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <polyline points="6 9 12 15 18 9"></polyline>
@@ -393,7 +557,7 @@
               </span>
             </summary>
             <div class="faq-body">
-              <p>
+              <p data-i18n-html="faq5_a">
                 Drop by our
                 <a
                   href="https://discord.gg/FdktCCqcqU"
@@ -412,11 +576,11 @@
       </div>
     </section>
 
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section section-alt" data-reveal>
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">The Studio</span>
-          <h2>ArtMind Games &amp; Community</h2>
+          <span class="section-kicker" data-i18n="studio_kicker">The Studio</span>
+          <h2 data-i18n="studio_title">ArtMind Games &amp; Community</h2>
         </div>
 
         <div class="studio-banner">
@@ -425,19 +589,18 @@
           </div>
           <div>
             <h3>ArtMind Games</h3>
-            <p>
-              <strong>ArtMind Games</strong> is an independent mobile game
-              studio focused on crafting high-energy 3D sports and arcade experiences built for
-              smooth performance and instant fun on mobile devices worldwide. More games coming
-              soon!
+            <p data-i18n-html="studio_bio">
+              <strong>ArtMind Games</strong> is an independent mobile game studio focused on
+              crafting high-energy 3D sports and arcade experiences built for smooth performance
+              and instant fun on mobile devices worldwide. More games coming soon!
             </p>
           </div>
         </div>
 
         <div class="grid-3">
           <div class="card">
-            <h3>Discord Community</h3>
-            <p style="margin-bottom: 16px;">
+            <h3 data-i18n="comm_title">Discord Community</h3>
+            <p style="margin-bottom: 16px;" data-i18n="comm_desc">
               Chat with other players, share match clips, report bugs, and get quick updates
               directly from the ArtMind Games team.
             </p>
@@ -446,21 +609,38 @@
               href="https://discord.gg/FdktCCqcqU"
               target="_blank"
               rel="noopener noreferrer"
+              data-i18n="comm_cta"
             >
               Open Discord
             </a>
           </div>
+
           <div class="card">
-            <h3>Player Support</h3>
-            <p>
+            <h3 data-i18n="supp_title">Player Support</h3>
+            <p data-i18n-html="supp_desc">
               Need help with <strong>Pickleball Rivals</strong>, cloud saves, purchases, or
               privacy requests? Email us directly at
               <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>.
             </p>
+            <div class="email-row">
+              <button
+                id="copy-email-btn"
+                type="button"
+                class="copy-btn"
+                data-email="artmindgames@gmail.com"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span data-copy-label data-i18n="copy_email">Copy email</span>
+              </button>
+            </div>
           </div>
+
           <div class="card">
-            <h3>Data &amp; Privacy Control</h3>
-            <p>
+            <h3 data-i18n="priv_card_title">Data &amp; Privacy Control</h3>
+            <p data-i18n-html="priv_card_desc">
               Disconnect Google Play Games anytime from your Google Account settings, or email
               <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>. Read our
               <a href="privacy-policy.html#data-deletion">Data Deletion guide</a>.
@@ -475,17 +655,26 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="artmind-logo.png" alt="ArtMind Games" />
-        <p class="footer-copy">&copy; 2026 ArtMind Games. All rights reserved.</p>
+        <p class="footer-copy" data-i18n="footer_copy">&copy; 2026 ArtMind Games. All rights reserved.</p>
       </div>
       <div class="footer-links">
-        <a href="./">Home</a>
-        <a href="#faq">FAQ</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+        <a href="./" data-i18n="footer_home">Home</a>
+        <a href="#games" data-i18n="nav_games">Games</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="privacy-policy.html" data-i18n="cta_privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="footer_terms">Terms of Service</a>
         <a href="app-ads.txt">app-ads.txt</a>
         <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>
       </div>
     </div>
   </footer>
+
+  <button id="back-to-top" type="button" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="app.js" defer></script>
 </body>
 </html>
