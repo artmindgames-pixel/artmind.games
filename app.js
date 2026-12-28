@@ -4,8 +4,8 @@
       page_title: "Pickleball Rivals — Official Website | ArtMind Games",
       nav_games: "Games",
       nav_features: "Features",
+      nav_guide: "How to Play",
       nav_updates: "Updates",
-      nav_cloud: "Cloud Save",
       nav_faq: "FAQ",
       nav_support: "Support",
       nav_privacy: "Privacy Policy",
@@ -14,6 +14,8 @@
         "<strong>Pickleball Rivals</strong> is a mobile 3D sports game crafted by <strong>ArtMind Games</strong>. Step onto the court for fast-paced 1v1 pickleball matches with realistic ball and paddle physics, authentic Kitchen Zone rules, upgradable gear, and global league progression on Android.",
       cta_play: "Get it on Google Play",
       cta_discord: "Join Discord",
+      cta_share: "Share",
+      cta_shared: "Link copied!",
       cta_privacy: "Privacy Policy",
       trust_1: "Android • Free to Play",
       trust_2: "1v1 3D Pickleball",
@@ -57,6 +59,21 @@
       feat4_title: "Intuitive Mobile Controls",
       feat4_desc:
         "Smooth touch and swipe controls make every serve, volley, and lob easy to learn and rewarding to master on Android smartphones and tablets.",
+      guide_kicker: "Quick Court Guide",
+      guide_title: "Kitchen Zone & Pro Tips in 15 Seconds",
+      guide_lead: "New to pickleball? Master the court layout and win longer rallies right from your first match.",
+      legend_kitchen: "Kitchen (Non-Volley Zone)",
+      legend_net: "Center Net",
+      legend_arc: "Cross-Court Shot Arc",
+      tip1_title: "Short Swipe vs. Long Swipe",
+      tip1_desc:
+        "Use a <strong>short swipe</strong> for a soft drop shot or dink near the net, and a <strong>long swipe</strong> to unleash a fast power drive deep into your rival’s court.",
+      tip2_title: "Escape Pressure with a Short Swipe",
+      tip2_desc:
+        "Pinned back by fast attacks? Don’t force a risky power shot — use a <strong>short swipe</strong> to reset the rally with a soft drop into the Kitchen and regain control.",
+      tip3_title: "Control the Kitchen Zone",
+      tip3_desc:
+        "The shaded 7-foot zone next to the net is the Kitchen (Non-Volley Zone). Pull rivals forward with short dinks, wait for a high return, then finish the point with a long-swipe drive.",
       upd_kicker: "What's New",
       upd_title: "Recent Game Updates",
       upd_lead: "We regularly ship improvements, balance tweaks, and new features based on player feedback.",
@@ -112,6 +129,7 @@
       studio_title: "ArtMind Games & Community",
       studio_bio:
         "<strong>ArtMind Games</strong> is an independent mobile game studio focused on crafting high-energy 3D sports and arcade experiences built for smooth performance and instant fun on mobile devices worldwide. More games coming soon!",
+      studio_press_cta: "Press Kit & Brand Assets",
       comm_title: "Discord Community",
       comm_desc:
         "Chat with other players, share match clips, report bugs, and get quick updates directly from the ArtMind Games team.",
@@ -126,6 +144,7 @@
         'Disconnect Google Play Games anytime from your Google Account settings, or email <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>. Read our <a href="privacy-policy.html#data-deletion">Data Deletion guide</a>.',
       footer_copy: "© 2026 ArtMind Games. All rights reserved.",
       footer_home: "Home",
+      footer_press: "Press Kit",
       footer_terms: "Terms of Service",
     },
 
@@ -133,8 +152,8 @@
       page_title: "Pickleball Rivals — Офіційний сайт | ArtMind Games",
       nav_games: "Ігри",
       nav_features: "Фічі",
+      nav_guide: "Як грати",
       nav_updates: "Оновлення",
-      nav_cloud: "Хмара",
       nav_faq: "FAQ",
       nav_support: "Підтримка",
       nav_privacy: "Політика",
@@ -143,6 +162,8 @@
         "<strong>Pickleball Rivals</strong> — це динамічна 3D-гра про піклбол від <strong>ArtMind Games</strong>. Виходьте на корт у матчах 1 на 1 з реалістичною фізикою м’яча й ракетки, справжніми правилами зони кухні, прокачуванням спорядження та світовими лігами на Android.",
       cta_play: "Завантажити в Google Play",
       cta_discord: "Наш Discord",
+      cta_share: "Поділитися",
+      cta_shared: "Посилання скопійовано!",
       cta_privacy: "Політика конфіденційності",
       trust_1: "Android • Безкоштовно",
       trust_2: "3D-піклбол 1 на 1",
@@ -186,6 +207,21 @@
       feat4_title: "Зручне керування на смартфоні",
       feat4_desc:
         "Плавні свайпи й торкання роблять кожну подачу, волей і свічку простими в освоєнні та приємними у виконанні.",
+      guide_kicker: "Швидкий гід по корту",
+      guide_title: "Зона кухні та поради за 15 секунд",
+      guide_lead: "Новачок у піклболі? Запам’ятайте три прості правила й вигравайте вже з першого матчу.",
+      legend_kitchen: "Кухня (зона без ударів з льоту)",
+      legend_net: "Сітка",
+      legend_arc: "Діагональна траєкторія удару",
+      tip1_title: "Короткий і довгий свайп",
+      tip1_desc:
+        "Робіть <strong>короткий свайп</strong> для м’якого дропшота чи дінка під сітку, а <strong>довгий свайп</strong> — для потужного швидкого драйву в глибину корту суперника.",
+      tip2_title: "Виходьте з-під пресингу коротким свайпом",
+      tip2_desc:
+        "Суперник притиснув швидкими атаками? Не ризикуйте силовим ударом — зробіть <strong>короткий свайп</strong>, щоб збити темп м’яким м’ячем у зону кухні та повернути контроль.",
+      tip3_title: "Контролюйте зону кухні (Kitchen Zone)",
+      tip3_desc:
+        "Виділена зона біля сітки — зона без ударів з льоту. Витягуйте суперника короткими дінками, дочекайтеся високої відповіді й завершуйте розіграш довгим свайпом.",
       upd_kicker: "Що нового",
       upd_title: "Останні оновлення гри",
       upd_lead: "Ми регулярно випускаємо покращення, правки балансу та нові можливості за відгуками гравців.",
@@ -241,6 +277,7 @@
       studio_title: "ArtMind Games і спільнота",
       studio_bio:
         "<strong>ArtMind Games</strong> — незалежна студія мобільних ігор, яка створює динамічні 3D-спортивні та аркадні проєкти з плавною роботою й миттєвим фаном для гравців по всьому світу. Нові ігри вже на підході!",
+      studio_press_cta: "Press Kit і медіа-матеріали",
       comm_title: "Спільнота в Discord",
       comm_desc:
         "Спілкуйтеся з іншими гравцями, діліться моментами з матчів, повідомляйте про баги та дізнавайтеся про оновлення першими.",
@@ -255,6 +292,7 @@
         'Ви можете відключити Google Play Games у налаштуваннях Google-акаунта або написати на <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>. Детальніше — в <a href="privacy-policy.html#data-deletion">інструкції видалення даних</a>.',
       footer_copy: "© 2026 ArtMind Games. Усі права захищено.",
       footer_home: "Головна",
+      footer_press: "Press Kit",
       footer_terms: "Умови використання",
     },
 
@@ -262,8 +300,8 @@
       page_title: "Pickleball Rivals — Opisyal na Website | ArtMind Games",
       nav_games: "Mga Laro",
       nav_features: "Mga Tampok",
+      nav_guide: "Paano Laruin",
       nav_updates: "Updates",
-      nav_cloud: "Cloud Save",
       nav_faq: "FAQ",
       nav_support: "Suporta",
       nav_privacy: "Privacy Policy",
@@ -272,6 +310,8 @@
         "Ang <strong>Pickleball Rivals</strong> ay isang 3D mobile sports game na gawa ng <strong>ArtMind Games</strong>. Pumasok sa court para sa mabilisang 1v1 pickleball matches na may makatotohanang ball at paddle physics, totoong Kitchen Zone rules, upgradable na gear, at global leagues sa Android.",
       cta_play: "I-download sa Google Play",
       cta_discord: "Sumali sa Discord",
+      cta_share: "I-share",
+      cta_shared: "Nakopya ang link!",
       cta_privacy: "Privacy Policy",
       trust_1: "Android • Libre Laruin",
       trust_2: "1v1 3D Pickleball",
@@ -315,6 +355,21 @@
       feat4_title: "Madaling Mobile Controls",
       feat4_desc:
         "Pinapadali ng smooth touch at swipe controls ang bawat serve, volley, at lob sa Android phones at tablets.",
+      guide_kicker: "Mabilisang Gabay sa Court",
+      guide_title: "Kitchen Zone at Pro Tips sa 15 Segundo",
+      guide_lead: "Bago sa pickleball? Alamin ang layout ng court at manalo agad sa una mong laban.",
+      legend_kitchen: "Kitchen (Non-Volley Zone)",
+      legend_net: "Net sa Gitna",
+      legend_arc: "Cross-Court na Tira",
+      tip1_title: "Maikling Swipe vs. Mahabang Swipe",
+      tip1_desc:
+        "Gumamit ng <strong>maikling swipe</strong> para sa malambot na drop shot o dink malapit sa net, at <strong>mahabang swipe</strong> para sa malakas at mabilis na drive sa court ng kalaban.",
+      tip2_title: "Kumawala sa Pressure Gamit ang Maikling Swipe",
+      tip2_desc:
+        "Naka-pressure dahil sa mabibilis na atake? Huwag pilitin ang malakas na tira — gumamit ng <strong>maikling swipe</strong> upang pabagalin ang rally sa Kitchen at bawiin ang kontrol.",
+      tip3_title: "Kontrolin ang Kitchen Zone",
+      tip3_desc:
+        "Ang bahagi malapit sa net ay ang Kitchen (Non-Volley Zone). Hilahin ang kalaban gamit ang maikling dinks, hintayin ang mataas na balik, at tapusin ng mahabang swipe drive.",
       upd_kicker: "Ano ang Bago",
       upd_title: "Mga Pinakabagong Update",
       upd_lead: "Regular kaming naglalabas ng improvements, balance updates, at bagong features mula sa feedback ng players.",
@@ -370,6 +425,7 @@
       studio_title: "ArtMind Games at Komunidad",
       studio_bio:
         "Ang <strong>ArtMind Games</strong> ay isang independent mobile game studio na nakatuon sa paggawa ng mabilis, masaya, at pulidong 3D sports at arcade games para sa mga manlalaro sa buong mundo. Marami pang larong paparating!",
+      studio_press_cta: "Press Kit at Brand Assets",
       comm_title: "Discord Community",
       comm_desc:
         "Makipag-usap sa ibang players, mag-share ng gameplay, mag-report ng bugs, at makatanggap ng updates direkta mula sa ArtMind Games team.",
@@ -384,6 +440,7 @@
         'Maaari mong i-disconnect ang Google Play Games anumang oras sa iyong Google Account settings, o mag-email sa <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>. Basahin ang <a href="privacy-policy.html#data-deletion">Data Deletion guide</a>.',
       footer_copy: "© 2026 ArtMind Games. Nakalaan ang lahat ng karapatan.",
       footer_home: "Home",
+      footer_press: "Press Kit",
       footer_terms: "Terms of Service",
     },
 
@@ -391,8 +448,8 @@
       page_title: "Pickleball Rivals — Sitio Oficial | ArtMind Games",
       nav_games: "Juegos",
       nav_features: "Funciones",
+      nav_guide: "Cómo jugar",
       nav_updates: "Novedades",
-      nav_cloud: "Nube",
       nav_faq: "FAQ",
       nav_support: "Soporte",
       nav_privacy: "Privacidad",
@@ -401,6 +458,8 @@
         "<strong>Pickleball Rivals</strong> es un juego deportivo 3D para móviles creado por <strong>ArtMind Games</strong>. Salta a la pista en intensos partidos 1v1 con física realista de bola y pala, reglas auténticas de la Kitchen Zone, equipo mejorable y ligas globales en Android.",
       cta_play: "Descargar en Google Play",
       cta_discord: "Unirse a Discord",
+      cta_share: "Compartir",
+      cta_shared: "¡Enlace copiado!",
       cta_privacy: "Política de Privacidad",
       trust_1: "Android • Gratis",
       trust_2: "Pickleball 3D 1v1",
@@ -444,6 +503,21 @@
       feat4_title: "Controles móviles intuitivos",
       feat4_desc:
         "Los gestos y toques fluidos hacen que cada saque, volea y globo sea fácil de aprender y satisfactorio de dominar.",
+      guide_kicker: "Guía rápida de pista",
+      guide_title: "Kitchen Zone y consejos pro en 15 segundos",
+      guide_lead: "¿Nuevo en el pickleball? Domina las zonas de la pista y gana puntos largos desde el primer partido.",
+      legend_kitchen: "Kitchen (Zona de no volea)",
+      legend_net: "Red central",
+      legend_arc: "Tiro cruzado",
+      tip1_title: "Swipe corto vs. Swipe largo",
+      tip1_desc:
+        "Haz un <strong>swipe corto</strong> para una dejada suave o dink cerca de la red, y un <strong>swipe largo</strong> para lanzar un drive rápido y potente al fondo de la pista rival.",
+      tip2_title: "Sal de la presión con un swipe corto",
+      tip2_desc:
+        "¿Te acorralan con ataques rápidos? No fuerces un golpe potente: usa un <strong>swipe corto</strong> para bajar el ritmo con una bola suave a la Kitchen y recuperar el control.",
+      tip3_title: "Domina la Kitchen Zone",
+      tip3_desc:
+        "La zona sombreada junto a la red es la Kitchen (zona de no volea). Acerca al rival con dinks cortos, espera una devolución alta y remata el punto con un swipe largo.",
       upd_kicker: "Novedades",
       upd_title: "Últimas actualizaciones",
       upd_lead: "Lanzamos mejoras, ajustes de equilibrio y nuevas funciones de forma continua según los comentarios de la comunidad.",
@@ -499,6 +573,7 @@
       studio_title: "ArtMind Games y Comunidad",
       studio_bio:
         "<strong>ArtMind Games</strong> es un estudio independiente de juegos móviles centrado en crear experiencias deportivas y arcade en 3D con gran rendimiento y diversión inmediata en todo el mundo. ¡Más juegos en camino!",
+      studio_press_cta: "Press Kit y recursos de marca",
       comm_title: "Comunidad en Discord",
       comm_desc:
         "Charla con otros jugadores, comparte jugadas, reporta errores y recibe novedades directamente del equipo de ArtMind Games.",
@@ -513,11 +588,38 @@
         'Desconecta Google Play Games en cualquier momento desde tu cuenta de Google, o escribe a <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>. Consulta la <a href="privacy-policy.html#data-deletion">guía de eliminación de datos</a>.',
       footer_copy: "© 2026 ArtMind Games. Todos los derechos reservados.",
       footer_home: "Inicio",
+      footer_press: "Press Kit",
       footer_terms: "Términos de Servicio",
     },
   };
 
   let currentLang = "en";
+
+  async function copyToClipboard(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (_) {
+      // Fallback below
+    }
+    const tmp = document.createElement("textarea");
+    tmp.value = text;
+    tmp.setAttribute("readonly", "");
+    tmp.style.position = "fixed";
+    tmp.style.opacity = "0";
+    document.body.appendChild(tmp);
+    tmp.select();
+    let ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch (_) {
+      ok = false;
+    }
+    document.body.removeChild(tmp);
+    return ok;
+  }
 
   function applyLanguage(lang) {
     const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
@@ -550,29 +652,30 @@
     try {
       localStorage.setItem("artmind_lang", currentLang);
     } catch (_) {
-      // Ignore storage errors in private browsing
+      // Ignore storage errors
     }
   }
 
-  // Initialize language switcher (stays English by default unless user explicitly saved a choice)
-  const langButtons = document.querySelectorAll(".lang-btn");
-  langButtons.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const targetLang = btn.getAttribute("data-lang");
-      applyLanguage(targetLang);
+  // Only initialize language switcher on pages that include it (keeps legal/press pages cleanly in EN)
+  const langSwitcher = document.querySelector(".lang-switcher");
+  if (langSwitcher) {
+    langSwitcher.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        applyLanguage(btn.getAttribute("data-lang"));
+      });
     });
-  });
 
-  try {
-    const saved = localStorage.getItem("artmind_lang");
-    if (saved && TRANSLATIONS[saved] && saved !== "en") {
-      applyLanguage(saved);
+    try {
+      const saved = localStorage.getItem("artmind_lang");
+      if (saved && TRANSLATIONS[saved] && saved !== "en") {
+        applyLanguage(saved);
+      }
+    } catch (_) {
+      // Ignore storage errors
     }
-  } catch (_) {
-    // Ignore storage errors
   }
 
-  // Mobile hamburger menu
+  // Unified mobile hamburger menu across all pages
   const navToggle = document.getElementById("nav-toggle");
   const mainNav = document.getElementById("main-nav");
   if (navToggle && mainNav) {
@@ -590,39 +693,49 @@
     });
   }
 
+  // Share Game button (native Web Share API on mobile, copy link fallback on desktop)
+  const shareBtn = document.getElementById("share-btn");
+  if (shareBtn) {
+    let shareTimer = null;
+    shareBtn.addEventListener("click", async () => {
+      const shareData = {
+        title: "Pickleball Rivals - 3D Sports! | ArtMind Games",
+        text: "Play fast-paced 1v1 3D pickleball matches on Android!",
+        url: "https://artmindgames-pixel.github.io/",
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+        }
+      }
+
+      const ok = await copyToClipboard(shareData.url);
+      if (ok) {
+        const label = shareBtn.querySelector("[data-share-label]");
+        const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+        shareBtn.classList.add("is-copied");
+        if (label) label.textContent = dict.cta_shared;
+        clearTimeout(shareTimer);
+        shareTimer = setTimeout(() => {
+          shareBtn.classList.remove("is-copied");
+          const activeDict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+          if (label) label.textContent = activeDict.cta_share;
+        }, 2200);
+      }
+    });
+  }
+
   // One-click Copy Email button
   const copyBtn = document.getElementById("copy-email-btn");
   if (copyBtn) {
     let timerId = null;
     copyBtn.addEventListener("click", async () => {
       const email = copyBtn.getAttribute("data-email") || "artmindgames@gmail.com";
-      let copied = false;
-      try {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          await navigator.clipboard.writeText(email);
-          copied = true;
-        }
-      } catch (_) {
-        copied = false;
-      }
-
-      if (!copied) {
-        const tmp = document.createElement("textarea");
-        tmp.value = email;
-        tmp.setAttribute("readonly", "");
-        tmp.style.position = "fixed";
-        tmp.style.opacity = "0";
-        document.body.appendChild(tmp);
-        tmp.select();
-        try {
-          document.execCommand("copy");
-          copied = true;
-        } catch (_) {
-          copied = false;
-        }
-        document.body.removeChild(tmp);
-      }
-
+      const copied = await copyToClipboard(email);
       if (copied) {
         const label = copyBtn.querySelector("[data-copy-label]");
         const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
@@ -638,6 +751,26 @@
     });
   }
 
+  // Generic Press Kit copy-text buttons ([data-copy-text])
+  document.querySelectorAll("[data-copy-text]").forEach((btn) => {
+    let tid = null;
+    const origLabel = btn.textContent.trim();
+    btn.addEventListener("click", async () => {
+      const text = btn.getAttribute("data-copy-text");
+      if (!text) return;
+      const ok = await copyToClipboard(text);
+      if (ok) {
+        btn.classList.add("is-copied");
+        btn.textContent = "Copied!";
+        clearTimeout(tid);
+        tid = setTimeout(() => {
+          btn.classList.remove("is-copied");
+          btn.textContent = origLabel;
+        }, 2000);
+      }
+    });
+  });
+
   // Back to Top floating button
   const backBtn = document.getElementById("back-to-top");
   if (backBtn) {
@@ -651,7 +784,7 @@
     });
   }
 
-  // Subtle progressive scroll reveal
+  // Progressive scroll reveal
   const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const revealNodes = document.querySelectorAll("[data-reveal]");
   if (!reduceMotion && "IntersectionObserver" in window && revealNodes.length) {

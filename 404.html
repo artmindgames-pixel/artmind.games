@@ -12,7 +12,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -21,11 +21,26 @@
         <img class="brand-logo" src="/artmind-logo.png" alt="ArtMind Games logo" />
         <span class="brand-sub">Games</span>
       </a>
-      <nav class="nav" aria-label="Main navigation">
+      <nav id="main-nav" class="nav" aria-label="Main navigation">
         <a href="/">Home</a>
+        <a href="/press.html">Press Kit</a>
         <a href="/privacy-policy.html">Privacy Policy</a>
         <a href="/terms.html">Terms</a>
       </nav>
+      <button
+        id="nav-toggle"
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
     </div>
   </header>
 
@@ -65,5 +80,6 @@
       </div>
     </div>
   </footer>
+  <script src="/app.js?v=4" defer></script>
 </body>
 </html>

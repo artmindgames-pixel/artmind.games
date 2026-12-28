@@ -6,7 +6,7 @@
   <title>Pickleball Rivals — Official Website | ArtMind Games</title>
   <meta
     name="description"
-    content="Official website of Pickleball Rivals - 3D Sports! by ArtMind Games on Android. Fast-paced 1v1 3D pickleball matches, custom paddles, Google Play Games Cloud Save, FAQ, and Privacy Policy."
+    content="Official website of Pickleball Rivals - 3D Sports! by ArtMind Games on Android. Fast-paced 1v1 3D pickleball matches, Kitchen Zone guide, custom paddles, Google Play Games Cloud Save, FAQ, and Privacy Policy."
   />
   <meta name="theme-color" content="#070b12" />
   <link rel="canonical" href="https://artmindgames-pixel.github.io/" />
@@ -36,7 +36,7 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -49,8 +49,8 @@
       <nav id="main-nav" class="nav" aria-label="Main navigation">
         <a href="#games" data-i18n="nav_games">Games</a>
         <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#court-guide" data-i18n="nav_guide">How to Play</a>
         <a href="#updates" data-i18n="nav_updates">Updates</a>
-        <a href="#cloud-save" data-i18n="nav_cloud">Cloud Save</a>
         <a href="#faq" data-i18n="nav_faq">FAQ</a>
         <a href="#contact" data-i18n="nav_support">Support</a>
         <a href="privacy-policy.html" data-i18n="nav_privacy">Privacy Policy</a>
@@ -167,6 +167,16 @@
               </svg>
               <span data-i18n="cta_discord">Join Discord</span>
             </a>
+            <button id="share-btn" type="button" class="btn btn-share">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+              <span data-share-label data-i18n="cta_share">Share</span>
+            </button>
             <a class="btn btn-secondary" href="privacy-policy.html" data-i18n="cta_privacy">
               Privacy Policy
             </a>
@@ -231,8 +241,8 @@
               class="qr-code-img"
               src="qr-google-play.svg"
               alt="QR code to download Pickleball Rivals - 3D Sports! on Google Play"
-              width="86"
-              height="86"
+              width="88"
+              height="88"
             />
             <div class="qr-copy">
               <strong data-i18n="qr_title">Scan to play on Android</strong>
@@ -395,7 +405,124 @@
       </div>
     </section>
 
-    <section id="updates" class="section" data-reveal>
+    <section id="court-guide" class="section" data-reveal>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="guide_kicker">Quick Court Guide</span>
+          <h2 data-i18n="guide_title">Kitchen Zone &amp; Pro Tips in 15 Seconds</h2>
+          <p data-i18n="guide_lead">
+            New to pickleball? Master the court layout and win longer rallies right from your first match.
+          </p>
+        </div>
+
+        <div class="court-guide-grid">
+          <div class="court-diagram-card">
+            <svg
+              class="court-diagram-svg"
+              viewBox="0 0 560 310"
+              role="img"
+              aria-label="Pickleball court layout showing service boxes, Kitchen non-volley zone, net, and cross-court shot arc"
+            >
+              <defs>
+                <linearGradient id="courtSurface" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0b3a44" />
+                  <stop offset="100%" stop-color="#0d2638" />
+                </linearGradient>
+                <linearGradient id="kitchenFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.34" />
+                  <stop offset="100%" stop-color="#0d9488" stop-opacity="0.22" />
+                </linearGradient>
+              </defs>
+              <!-- Outer surround -->
+              <rect width="560" height="310" rx="14" fill="#081320" />
+              <!-- Playable court -->
+              <rect x="34" y="34" width="492" height="242" rx="6" fill="url(#courtSurface)" stroke="#e2e8f0" stroke-width="2.5" />
+              <!-- Kitchen (Non-Volley Zone) -->
+              <rect x="200" y="34" width="160" height="242" fill="url(#kitchenFill)" />
+              <!-- Kitchen boundary lines -->
+              <line x1="200" y1="34" x2="200" y2="276" stroke="#2dd4bf" stroke-width="2.5" />
+              <line x1="360" y1="34" x2="360" y2="276" stroke="#2dd4bf" stroke-width="2.5" />
+              <!-- Center service lines -->
+              <line x1="34" y1="155" x2="200" y2="155" stroke="#cbd5e1" stroke-width="2" />
+              <line x1="360" y1="155" x2="526" y2="155" stroke="#cbd5e1" stroke-width="2" />
+              <!-- Center Net -->
+              <line x1="280" y1="22" x2="280" y2="288" stroke="#a3e635" stroke-width="3.5" stroke-dasharray="7 5" />
+              <circle cx="280" cy="22" r="4.5" fill="#a3e635" />
+              <circle cx="280" cy="288" r="4.5" fill="#a3e635" />
+              <!-- Cross-court shot arc & ball -->
+              <path d="M 74 218 Q 280 72 478 96" fill="none" stroke="#fde047" stroke-width="3" stroke-dasharray="6 6" />
+              <circle cx="74" cy="218" r="6" fill="#a3e635" />
+              <circle cx="478" cy="96" r="10" fill="#fde047" />
+              <circle cx="475" cy="93" r="1.5" fill="#854d0e" />
+              <circle cx="481" cy="94" r="1.5" fill="#854d0e" />
+              <circle cx="478" cy="99" r="1.5" fill="#854d0e" />
+              <!-- Court labels -->
+              <text x="117" y="96" fill="#cbd5e1" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">LEFT SERVICE</text>
+              <text x="117" y="218" fill="#cbd5e1" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">RIGHT SERVICE</text>
+              <text x="240" y="158" fill="#ccfbf1" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="700" text-anchor="middle" transform="rotate(-90 240 158)" letter-spacing="1.4">KITCHEN</text>
+              <text x="320" y="158" fill="#ccfbf1" font-family="Space Grotesk, sans-serif" font-size="12" font-weight="700" text-anchor="middle" transform="rotate(90 320 158)" letter-spacing="1.4">KITCHEN</text>
+              <text x="443" y="218" fill="#cbd5e1" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">SERVICE BOX</text>
+              <text x="280" y="15" fill="#bef264" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="1.5">NET</text>
+            </svg>
+
+            <div class="court-legend">
+              <span class="legend-item">
+                <span class="legend-swatch" style="background: #2dd4bf;"></span>
+                <span data-i18n="legend_kitchen">Kitchen (Non-Volley Zone)</span>
+              </span>
+              <span class="legend-item">
+                <span class="legend-swatch" style="background: #a3e635;"></span>
+                <span data-i18n="legend_net">Center Net</span>
+              </span>
+              <span class="legend-item">
+                <span class="legend-swatch" style="background: #fde047;"></span>
+                <span data-i18n="legend_arc">Cross-Court Shot Arc</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="tip-stack">
+            <article class="tip-card">
+              <div class="tip-num" aria-hidden="true">01</div>
+              <div>
+                <h3 data-i18n="tip1_title">Short Swipe vs. Long Swipe</h3>
+                <p data-i18n-html="tip1_desc">
+                  Use a <strong>short swipe</strong> for a soft drop shot or dink near the net,
+                  and a <strong>long swipe</strong> to unleash a fast power drive deep into your
+                  rival&rsquo;s court.
+                </p>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-num" aria-hidden="true">02</div>
+              <div>
+                <h3 data-i18n="tip2_title">Escape Pressure with a Short Swipe</h3>
+                <p data-i18n-html="tip2_desc">
+                  Pinned back by fast attacks? Don&rsquo;t force a risky power shot — use a
+                  <strong>short swipe</strong> to reset the rally with a soft drop into the
+                  Kitchen and regain control.
+                </p>
+              </div>
+            </article>
+
+            <article class="tip-card">
+              <div class="tip-num" aria-hidden="true">03</div>
+              <div>
+                <h3 data-i18n="tip3_title">Control the Kitchen Zone</h3>
+                <p data-i18n="tip3_desc">
+                  The shaded 7-foot zone next to the net is the Kitchen (Non-Volley Zone). Pull
+                  rivals forward with short dinks, wait for a high return, then finish the point
+                  with a long-swipe drive.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="updates" class="section section-alt" data-reveal>
       <div class="container">
         <div class="section-header">
           <span class="section-kicker" data-i18n="upd_kicker">What's New</span>
@@ -445,7 +572,7 @@
       </div>
     </section>
 
-    <section id="cloud-save" class="section section-alt" data-reveal>
+    <section id="cloud-save" class="section" data-reveal>
       <div class="container">
         <div class="section-header">
           <span class="section-kicker" data-i18n="cloud_kicker">Player Data Transparency</span>
@@ -491,7 +618,7 @@
       </div>
     </section>
 
-    <section id="faq" class="section" data-reveal>
+    <section id="faq" class="section section-alt" data-reveal>
       <div class="container">
         <div class="section-header">
           <span class="section-kicker" data-i18n="faq_kicker">Player Help</span>
@@ -603,7 +730,7 @@
       </div>
     </section>
 
-    <section id="contact" class="section section-alt" data-reveal>
+    <section id="contact" class="section" data-reveal>
       <div class="container">
         <div class="section-header">
           <span class="section-kicker" data-i18n="studio_kicker">The Studio</span>
@@ -621,6 +748,11 @@
               crafting high-energy 3D sports and arcade experiences built for smooth performance
               and instant fun on mobile devices worldwide. More games coming soon!
             </p>
+            <div class="email-row">
+              <a class="btn btn-secondary" href="press.html" data-i18n="studio_press_cta">
+                Press Kit &amp; Brand Assets
+              </a>
+            </div>
           </div>
         </div>
 
@@ -687,7 +819,7 @@
       <div class="footer-links">
         <a href="./" data-i18n="footer_home">Home</a>
         <a href="#games" data-i18n="nav_games">Games</a>
-        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="press.html" data-i18n="footer_press">Press Kit</a>
         <a href="privacy-policy.html" data-i18n="cta_privacy">Privacy Policy</a>
         <a href="terms.html" data-i18n="footer_terms">Terms of Service</a>
         <a href="app-ads.txt">app-ads.txt</a>
@@ -702,6 +834,6 @@
     </svg>
   </button>
 
-  <script src="app.js?v=3" defer></script>
+  <script src="app.js?v=4" defer></script>
 </body>
 </html>
