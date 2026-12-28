@@ -302,6 +302,37 @@ code {
   background: rgba(163, 230, 53, 0.08);
 }
 
+.btn-discord {
+  background: rgba(88, 101, 242, 0.16);
+  color: #e0e7ff;
+  border-color: rgba(88, 101, 242, 0.45);
+}
+
+.btn-discord:hover {
+  background: rgba(88, 101, 242, 0.28);
+  border-color: rgba(129, 140, 248, 0.75);
+  color: #ffffff;
+  box-shadow: 0 10px 26px rgba(88, 101, 242, 0.28);
+}
+
+.nav-discord {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(88, 101, 242, 0.16);
+  border: 1px solid rgba(88, 101, 242, 0.42);
+  color: #c7d2fe !important;
+  font-weight: 600 !important;
+  font-size: 0.86rem !important;
+}
+
+.nav-discord:hover {
+  background: rgba(88, 101, 242, 0.28);
+  color: #ffffff !important;
+}
+
 .trust-strip {
   display: flex;
   flex-wrap: wrap;
@@ -590,6 +621,89 @@ code {
   margin: 0;
   color: var(--ink-secondary);
   font-size: 0.98rem;
+}
+
+/* FAQ Accordion */
+.faq-list {
+  display: grid;
+  gap: 14px;
+  max-width: 860px;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color 0.16s ease, background 0.16s ease;
+  overflow: hidden;
+}
+
+.faq-item:hover,
+.faq-item[open] {
+  border-color: var(--border-lime);
+}
+
+.faq-item[open] {
+  background: var(--surface-hover);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 20px 24px;
+  font-family: "Space Grotesk", "Inter", sans-serif;
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-chevron {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(163, 230, 53, 0.1);
+  border: 1px solid rgba(163, 230, 53, 0.25);
+  color: var(--lime);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.faq-item[open] .faq-chevron {
+  transform: rotate(180deg);
+  background: rgba(163, 230, 53, 0.2);
+}
+
+.faq-body {
+  padding: 0 24px 20px;
+  color: var(--ink-secondary);
+  font-size: 0.96rem;
+}
+
+.faq-body p {
+  margin: 0;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 860px) {
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Legal Document Layout */
