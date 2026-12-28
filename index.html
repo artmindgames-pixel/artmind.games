@@ -8,23 +8,38 @@
     name="description"
     content="Official website of ArtMind Games, developer of Pickleball Rivals - 3D Sports! on Android. Learn about the game, cloud save support via Google Play Games, and our Privacy Policy."
   />
-  <!-- Google Search Console verification tag: paste your meta tag below if verifying via HTML tag -->
-  <link rel="icon" type="image/png" href="pickleball-icon.png" />
+  <meta name="theme-color" content="#070b12" />
+  <!-- Google Search Console verified via HTML file googlea66aed09e18146c3.html -->
+  <link rel="icon" type="image/png" href="artmind-favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true">AM</span>
-        <span>ArtMind Games</span>
+      <a class="brand" href="./" aria-label="ArtMind Games Home">
+        <img class="brand-logo" src="artmind-logo.png" alt="ArtMind Games logo" />
+        <span class="brand-sub">Games</span>
       </a>
       <nav class="nav" aria-label="Main navigation">
         <a href="#features">Features</a>
-        <a href="#google-services">Cloud Save &amp; Data</a>
-        <a href="#contact">Support</a>
+        <a href="#google-services">Cloud Save</a>
+        <a href="#contact">Studio &amp; Support</a>
         <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+        <a href="terms.html">Terms</a>
+        <a
+          class="nav-cta"
+          href="https://play.google.com/store/apps/details?id=com.ArtMindGames.Pickleball&amp;hl=en"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Google Play
+        </a>
       </nav>
     </div>
   </header>
@@ -33,14 +48,20 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">ArtMind Games • Official App Home Page</span>
-          <h1>Pickleball Rivals – 3D Sports!</h1>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            ArtMind Games • Official App Home Page
+          </span>
+          <h1>
+            Pickleball Rivals<br />
+            <span class="text-gradient">3D Sports!</span>
+          </h1>
           <p class="hero-lead">
-            Step onto the court in fast-paced 1v1 3D pickleball matches developed by
+            Step onto the court in fast-paced 1v1 3D pickleball matches crafted by
             <strong>ArtMind Games</strong>. Master realistic ball and paddle physics,
-            respect the Kitchen Zone, upgrade custom gear, and rise through global leagues
-            on Android.
+            respect the Kitchen Zone, unlock custom gear, and climb global leagues on Android.
           </p>
+
           <div class="btn-row">
             <a
               class="btn btn-primary"
@@ -48,15 +69,39 @@
               target="_blank"
               rel="noopener noreferrer"
             >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.6 2.3c-.3.3-.6.9-.6 1.6v16.2c0 .7.3 1.3.6 1.6l.1.1 9.1-9.1v-.2L3.7 2.2l-.1.1zm12.2 12.4-3-3v-.4l3-3 .1.1 3.6 2c1 .6 1 1.6 0 2.2l-3.6 2-.1.1zm-3.1-3.2L4.6 19.6c.4.4 1.1.4 1.8 0l9.5-5.4-3.2-2.7zm0-3L15.9 5.8 6.4.4C5.7 0 5 0 4.6.4l8.1 8.1z" />
+              </svg>
               Get it on Google Play
             </a>
             <a class="btn btn-secondary" href="privacy-policy.html">
               Privacy Policy
             </a>
           </div>
+
+          <div class="trust-strip">
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Android • Free to Play
+            </span>
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              1v1 3D Pickleball
+            </span>
+            <span class="trust-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Google Play Cloud Save
+            </span>
+          </div>
         </div>
 
-        <aside class="app-card" aria-label="App overview">
+        <aside class="game-card" aria-label="Featured game overview">
           <div class="app-icon-wrap">
             <img
               class="app-icon"
@@ -67,13 +112,27 @@
             />
           </div>
           <h2>Pickleball Rivals - 3D Sports!</h2>
-          <p class="app-meta">Developed by ArtMind Games</p>
-          <ul class="pill-list">
-            <li>Android</li>
-            <li>3D Sports</li>
-            <li>1v1 Pickleball</li>
-            <li>Google Cloud Save</li>
-          </ul>
+          <p class="game-meta">Published by ArtMind Games</p>
+
+          <div class="spec-grid">
+            <div class="spec-pill">
+              <strong>Gameplay</strong>
+              1v1 3D Matches
+            </div>
+            <div class="spec-pill">
+              <strong>Rules</strong>
+              Kitchen Zone
+            </div>
+            <div class="spec-pill">
+              <strong>Gear</strong>
+              Custom Paddles
+            </div>
+            <div class="spec-pill">
+              <strong>Progress</strong>
+              Cloud Saves
+            </div>
+          </div>
+
           <span class="pkg-id">com.ArtMindGames.Pickleball</span>
         </aside>
       </div>
@@ -82,15 +141,24 @@
     <section id="features" class="section">
       <div class="container">
         <div class="section-header">
-          <h2>About the Game</h2>
+          <span class="section-kicker">Built for Mobile Sports</span>
+          <h2>Fast Rallies. Authentic Pickleball.</h2>
           <p>
-            Designed for both casual rallies and competitive play, Pickleball Rivals brings
-            authentic pickleball mechanics to mobile with responsive controls and crisp 3D visuals.
+            Designed for both quick casual rallies and competitive league matches, Pickleball
+            Rivals brings responsive touch controls and crisp 3D courts to Android.
           </p>
         </div>
 
         <div class="grid-2">
           <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="9.5" cy="9.5" r="1"></circle>
+                <circle cx="14.5" cy="9.5" r="1"></circle>
+                <circle cx="12" cy="14.5" r="1"></circle>
+              </svg>
+            </div>
             <h3>Authentic 1v1 Pickleball Action</h3>
             <p>
               Compete in dynamic head-to-head matches featuring realistic ball trajectories,
@@ -99,6 +167,11 @@
           </article>
 
           <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
             <h3>Unlockable Paddles &amp; Gear</h3>
             <p>
               Collect and upgrade specialized pickleball paddles and equipment to match your
@@ -107,6 +180,16 @@
           </article>
 
           <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
             <h3>World Tour &amp; League Progression</h3>
             <p>
               Play across vibrant global arenas, defeat skilled rivals, earn rewards, and
@@ -115,6 +198,12 @@
           </article>
 
           <article class="card">
+            <div class="icon-box" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
             <h3>Intuitive Mobile Controls</h3>
             <p>
               Smooth touch and swipe controls make every serve, volley, and lob easy to learn
@@ -128,36 +217,44 @@
     <section id="google-services" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <h2>How We Use Google Sign-In &amp; User Data</h2>
+          <span class="section-kicker">Player Data Transparency</span>
+          <h2>How We Use Google Sign-In &amp; Cloud Saves</h2>
           <p>
-            Transparency is important to ArtMind Games. Below is a clear summary of how
-            <strong>Pickleball Rivals - 3D Sports!</strong> interacts with Google services.
+            Transparency matters to ArtMind Games. Here is exactly how
+            <strong>Pickleball Rivals - 3D Sports!</strong> uses Google services when you
+            choose to sign in.
           </p>
         </div>
 
         <div class="highlight-box">
           <div>
-            <h3>Cloud Saves via Google Play Games Services</h3>
+            <h3>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              Cloud Saves via Google Play Games Services
+            </h3>
             <p>
               When you choose to sign in with your Google account in
               <strong>Pickleball Rivals - 3D Sports!</strong>, Google OAuth / Google Play Games
-              Services is used solely to:
+              Services (including the app-specific <code>drive.appdata</code> container) is used
+              strictly to:
             </p>
             <ul>
               <li>Authenticate your player profile securely through Google Play Games.</li>
               <li>Save and synchronize your game progress (career progress, unlocked paddles, gear, and settings) to the cloud.</li>
               <li>Restore your progress seamlessly if you switch devices or reinstall the game.</li>
             </ul>
-            <p style="margin-top: 12px; margin-bottom: 0;">
-              We do <strong>not</strong> sell your Google account information and do not use
-              Google account data for advertising. Full details regarding Google user data,
-              third-party advertising and analytics SDKs (Unity LevelPlay, AppMetrica, Firebase),
-              and data deletion are available in our
-              <a href="privacy-policy.html">Privacy Policy</a>.
+            <p style="margin-top: 14px; margin-bottom: 0;">
+              We do <strong>not</strong> sell your Google account information and do not share
+              Google sign-in data with advertising networks. Full details on Google user data,
+              third-party SDKs (Unity LevelPlay, AppMetrica, Firebase), and data deletion are
+              available in our <a href="privacy-policy.html">Privacy Policy</a>.
             </p>
           </div>
           <div class="highlight-actions">
             <a class="btn btn-primary" href="privacy-policy.html">Read Privacy Policy</a>
+            <a class="btn btn-secondary" href="privacy-policy.html#data-deletion">Data Deletion</a>
             <a class="btn btn-secondary" href="terms.html">Terms of Service</a>
           </div>
         </div>
@@ -167,20 +264,30 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="section-header">
-          <h2>About ArtMind Games &amp; Support</h2>
-          <p>
-            <strong>ArtMind Games</strong> (Mykola Fedorenko) is an independent mobile game
-            studio creating accessible, high-energy 3D sports and casual games for players
-            worldwide.
-          </p>
+          <span class="section-kicker">The Studio</span>
+          <h2>ArtMind Games &amp; Player Support</h2>
+        </div>
+
+        <div class="studio-banner">
+          <div class="studio-emblem-stage">
+            <img src="artmind-logo.png" alt="ArtMind Games studio emblem" />
+          </div>
+          <div>
+            <h3>ArtMind Games</h3>
+            <p>
+              <strong>ArtMind Games</strong> (Mykola Fedorenko) is an independent mobile game
+              studio focused on crafting high-energy 3D sports and arcade experiences built for
+              smooth performance and instant fun on mobile devices worldwide.
+            </p>
+          </div>
         </div>
 
         <div class="grid-2">
           <div class="card">
             <h3>Developer &amp; Player Support</h3>
             <p>
-              Have questions about <strong>Pickleball Rivals - 3D Sports!</strong>, cloud
-              saves, bug reports, or privacy requests? Contact us directly by email at
+              Questions about <strong>Pickleball Rivals - 3D Sports!</strong>, cloud saves,
+              bug reports, or privacy requests? Reach us directly at
               <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>.
             </p>
           </div>
@@ -201,11 +308,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy">&copy; 2026 Mykola Fedorenko (ArtMind Games). All rights reserved.</p>
+      <div class="footer-brand">
+        <img src="artmind-logo.png" alt="ArtMind Games" />
+        <p class="footer-copy">&copy; 2026 Mykola Fedorenko (ArtMind Games). All rights reserved.</p>
+      </div>
       <div class="footer-links">
         <a href="./">Home</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
+        <a href="app-ads.txt">app-ads.txt</a>
         <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>
       </div>
     </div>

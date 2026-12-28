@@ -8,15 +8,22 @@
     name="description"
     content="Privacy Policy for the mobile game Pickleball Rivals - 3D Sports! (com.ArtMindGames.Pickleball) by Mykola Fedorenko (ArtMind Games)."
   />
-  <link rel="icon" type="image/png" href="pickleball-icon.png" />
+  <meta name="theme-color" content="#070b12" />
+  <link rel="icon" type="image/png" href="artmind-favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./">
-        <span class="brand-mark" aria-hidden="true">AM</span>
-        <span>ArtMind Games</span>
+      <a class="brand" href="./" aria-label="ArtMind Games Home">
+        <img class="brand-logo" src="artmind-logo.png" alt="ArtMind Games logo" />
+        <span class="brand-sub">Games</span>
       </a>
       <nav class="nav" aria-label="Main navigation">
         <a href="./">Home</a>
@@ -102,8 +109,8 @@
           <li>
             <strong>App-Specific Saved Game Data:</strong> Your in-game progress, career/league
             advancement, unlocked paddles and gear, rewards, and settings created within
-            Pickleball Rivals and stored in your app-specific Google Play Games Saved Games
-            container.
+            Pickleball Rivals and stored in your app-specific Google Play Games Saved Games /
+            Google Drive App Data (<code>drive.appdata</code>) container.
           </li>
         </ul>
         <p>
@@ -543,7 +550,10 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy">Pickleball Rivals &mdash; Mykola Fedorenko (ArtMind Games)</p>
+      <div class="footer-brand">
+        <img src="artmind-logo.png" alt="ArtMind Games" />
+        <p class="footer-copy">Pickleball Rivals &mdash; Mykola Fedorenko (ArtMind Games)</p>
+      </div>
       <div class="footer-links">
         <a href="./">Home</a>
         <a href="privacy-policy.html">Privacy Policy</a>
