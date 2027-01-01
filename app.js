@@ -1,37 +1,43 @@
 const TRANSLATIONS = {
   en: {
-    title_studio: "ArtMind Games — Independent 3D Mobile Game Studio",
+    title_studio: "ArtMind Games — 3D Mobile Game Studio",
+    title_games: "Games — ArtMind Games",
+    title_news: "News & Updates — ArtMind Games",
+    title_about: "About Studio — ArtMind Games",
+    title_support: "Player Support — ArtMind Games",
     title_pickleball: "Pickleball Rivals - 3D Sports! | ArtMind Games",
     nav_studio_home: "Studio",
     nav_games: "Games",
+    nav_news: "News",
     nav_features: "Features",
     nav_guide: "How to Play",
     nav_updates: "Updates",
     nav_cloud: "Cloud Save",
     nav_faq: "FAQ",
-    nav_press: "Press Kit",
     nav_support: "Support",
     nav_privacy: "Privacy Policy",
-    // Studio Homepage
-    studio_eyebrow: "Independent Mobile Game Studio",
-    studio_h1_top: "Crafting High-Energy",
-    studio_h1_accent: "3D Mobile Games",
-    studio_hero_lead:
-      "<strong>ArtMind Games</strong> builds fast, responsive 3D sports and arcade experiences engineered for instant fun, crisp physics, and smooth performance on mobile devices worldwide.",
-    studio_cta_games: "Explore Our Games",
-    studio_cta_discord: "Join Discord",
-    studio_cta_press: "Press Kit",
+    nav_play_pb: "Pickleball Rivals",
+    // Home Studio Stage
+    stage_pb_eyebrow: "Flagship Release • Android",
+    stage_pb_lead:
+      "Fast-paced 1v1 3D pickleball crafted by <strong>ArtMind Games</strong>. Master short-swipe dinks, long-swipe power drives, authentic Kitchen Zone rules, and Google Play Cloud Saves.",
+    stage_badge_left: "Free to Play • Android",
+    stage_badge_right: "Explore →",
+    stage_next_eyebrow: "In Development • ArtMind Labs",
+    stage_next_lead:
+      "Our next 3D mobile experience is already taking shape inside ArtMind Games. Fresh mechanics, crisp physics, and competitive energy — details stay under wraps until we’re ready to reveal it.",
     studio_trust_1: "3D Mobile First",
     studio_trust_2: "Crisp 60 FPS Feel",
-    studio_trust_3: "Community-Driven",
-    studio_live_badge: "Live Studio",
-    metric_1: "Sports Engine",
-    metric_2: "Smooth Feel",
-    metric_3: "Google Play",
+    studio_cta_press: "Press Kit",
     spotlight_label: "Flagship Release • Android",
     games_kicker: "Our Games",
-    games_title: "Studio Portfolio",
-    games_lead: "Every title is built from the ground up for quick sessions, authentic game feel, and rewarding competition.",
+    games_title: "Play ArtMind Games",
+    games_lead:
+      "Every title is built from the ground up for quick sessions, authentic game feel, and rewarding competition.",
+    view_all_games: "All Games →",
+    view_all_news: "All News →",
+    view_help_center: "Help Center →",
+    read_more: "Read update →",
     game1_status: "Available Now",
     game1_desc:
       "Fast-paced 1v1 3D pickleball with realistic ball and paddle physics, Kitchen Zone rules, upgradable gear, and Google Play Cloud Save.",
@@ -45,6 +51,48 @@ const TRANSLATIONS = {
     game2_desc:
       "Something new is quietly taking shape inside the ArtMind Games studio. New mechanics, fresh energy — details stay under wraps for now.",
     game2_tag: "Coming Soon • Stay Tuned",
+    // Inner Page Banners & Filters
+    games_page_title: "Our Games",
+    games_page_lead:
+      "High-energy 3D mobile games engineered by ArtMind Games — pick up in seconds, master for seasons.",
+    filter_all: "All Titles",
+    filter_all_news: "All Posts",
+    news_page_title: "News & Devlog",
+    news_page_lead:
+      "Studio announcements, game updates, physics improvements, and behind-the-scenes progress from ArtMind Games.",
+    news_cat_studio: "Studio",
+    news_cat_tech: "Cloud & Tech",
+    news0_title: "Welcome to artmind.games",
+    news0_excerpt:
+      "Our official studio domain is live with dedicated game portals, an interactive Pickleball Court Lab, Press Kit, and Help Center.",
+    news0_body1:
+      "ArtMind Games now has its official studio home at artmind.games. The site brings together dedicated portals for every title, our interactive Pickleball Rivals Court Lab, a direct Press Kit for creators, and a full Help Center for players.",
+    news0_body2:
+      "As we expand Pickleball Rivals and build Project #02 behind the scenes, this newsroom will be our home for patch notes, community highlights, and milestone announcements.",
+    news_cloud_extra:
+      'Cloud backup is completely optional and uses your private app-specific Google Play Games container. Need help syncing across phones? Visit our <a href="support.html">Player Support page</a>.',
+    news_paddle_extra:
+      "Whether you prefer crisp net control with soft short-swipe dinks or aggressive baseline power drives, paddle upgrades let you tune your court feel as you climb higher leagues.",
+    news_physics_extra:
+      'Want to sharpen your timing? Try our <a href="pickleball-rivals.html#court-guide">Interactive Court &amp; Swipe Guide</a> to see how short swipes neutralize pressure and set up long-swipe winners.',
+    about_page_title: "About ArtMind Games",
+    about_page_lead:
+      "An independent mobile game studio obsessed with game feel, crisp 3D sports physics, and building directly alongside our community.",
+    home_studio_desc:
+      "ArtMind Games is an independent mobile studio focused on crisp 3D sports physics, responsive swipe controls, smooth 60 FPS performance, and direct dialogue with our players.",
+    cta_about_studio: "About ArtMind Studio",
+    about_press_desc:
+      "Creators, journalists, and partners can download high-resolution logos, app icons, key art, and fact sheets directly from our Press Kit.",
+    about_press_btn: "Open Press Kit",
+    support_page_title: "Player Support",
+    support_page_lead:
+      "Need help with cloud saves, moving to a new phone, privacy choices, or bug reports? We’re here to help.",
+    supp_direct_kicker: "Direct Email",
+    supp_fast_kicker: "Fastest Replies",
+    supp_email_btn: "Send Email",
+    supp_legal_title: "Privacy, Data Deletion & Terms",
+    supp_legal_desc:
+      "Review how ArtMind Games handles Google Play Games cloud saves, analytics, ads, and how to delete your data at any time.",
     values_kicker: "How We Build",
     values_title: "Built to Feel Great in Your Hands",
     values_lead: "We focus on tight controls, clean 3D visuals, and updates driven directly by our players.",
@@ -57,26 +105,22 @@ const TRANSLATIONS = {
     val3_title: "Built With Our Community",
     val3_desc:
       "We talk directly with players in Discord, track feedback closely, and ship meaningful updates continuously.",
-    studio_news_kicker: "Studio Updates",
+    studio_news_kicker: "Studio News",
     studio_news_title: "Latest From ArtMind Games",
-    studio_news_lead: "Recent releases, technical milestones, and improvements across our games.",
-    comm_kicker: "Connect",
-    comm_section_title: "Community, Press & Support",
+    studio_news_lead: "Release notes, technical milestones, and studio announcements.",
+    comm_kicker: "Community",
+    comm_section_title: "Community, Press & Partnerships",
     comm_title: "Discord Community",
     comm_desc:
       "Chat with other players, share match clips, report bugs, and get quick updates directly from the ArtMind Games team.",
     comm_cta: "Open Discord",
-    supp_title: "Player Support",
+    supp_title: "Contact ArtMind Support",
     supp_desc:
       'Need help with our games, cloud saves, purchases, or privacy requests? Email us directly at <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>.',
     copy_email: "Copy email",
     copied_email: "Copied!",
-    press_card_title: "Press & Legal",
-    press_card_desc:
-      'Download official logos and game assets in our <a href="press.html">Press Kit</a>, or review our <a href="privacy-policy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.',
-    // Pickleball Rivals Game Page
-    back_studio: "← Back to ArtMind Games",
-    pb_eyebrow: "ArtMind Games • Official Game Page",
+    // Pickleball Rivals Game Portal
+    pb_eyebrow: "ArtMind Games • Official Game Portal",
     pb_lead:
       "<strong>Pickleball Rivals</strong> is a mobile 3D sports game crafted by <strong>ArtMind Games</strong>. Step onto the court for fast-paced 1v1 pickleball matches with realistic ball and paddle physics, authentic Kitchen Zone rules, upgradable gear, and global league progression on Android.",
     cta_play: "Get it on Google Play",
@@ -191,45 +235,56 @@ const TRANSLATIONS = {
     faq5_q: "Found a bug or have feedback for the team?",
     faq5_a:
       'Drop by our <a href="https://discord.gg/FdktCCqcqU" target="_blank" rel="noopener noreferrer">Discord community</a> or email us directly at <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a> — we read every message and regularly ship fixes based on player feedback.',
+    // Footer
+    footer_tagline:
+      "Independent mobile game studio crafting fast, tactile 3D sports experiences for players worldwide.",
+    footer_col_explore: "Studio",
+    footer_col_games: "Games",
+    footer_col_legal: "Support & Legal",
     footer_copy: "© 2027 ArtMind Games. All rights reserved.",
-    footer_home: "Studio Home",
+    footer_home: "Home",
     footer_press: "Press Kit",
     footer_terms: "Terms of Service",
   },
 
   uk: {
-    title_studio: "ArtMind Games — Незалежна студія 3D-мобільних ігор",
+    title_studio: "ArtMind Games — Студія 3D-мобільних ігор",
+    title_games: "Ігри — ArtMind Games",
+    title_news: "Новини та оновлення — ArtMind Games",
+    title_about: "Про студію — ArtMind Games",
+    title_support: "Підтримка гравців — ArtMind Games",
     title_pickleball: "Pickleball Rivals - 3D Sports! | ArtMind Games",
     nav_studio_home: "Студія",
     nav_games: "Ігри",
+    nav_news: "Новини",
     nav_features: "Фічі",
     nav_guide: "Як грати",
     nav_updates: "Оновлення",
     nav_cloud: "Хмара",
     nav_faq: "FAQ",
-    nav_press: "Press Kit",
     nav_support: "Підтримка",
     nav_privacy: "Політика",
-    // Studio Homepage
-    studio_eyebrow: "Незалежна студія мобільних ігор",
-    studio_h1_top: "Створюємо драйвові",
-    studio_h1_accent: "3D-мобільні ігри",
-    studio_hero_lead:
-      "<strong>ArtMind Games</strong> створює динамічні 3D-спортивні та аркадні ігри з відточеною фізикою, миттєвим фаном і плавною роботою на смартфонах по всьому світу.",
-    studio_cta_games: "Наші ігри",
-    studio_cta_discord: "Наш Discord",
-    studio_cta_press: "Press Kit",
+    nav_play_pb: "Pickleball Rivals",
+    // Home Studio Stage
+    stage_pb_eyebrow: "Флагманський реліз • Android",
+    stage_pb_lead:
+      "Динамічний 3D-піклбол 1 на 1 від <strong>ArtMind Games</strong>. Опануйте короткі дінки, потужні довгі драйви, справжні правила Kitchen Zone та хмарні збереження Google Play.",
+    stage_badge_left: "Безкоштовно • Android",
+    stage_badge_right: "Детальніше →",
+    stage_next_eyebrow: "У розробці • ArtMind Labs",
+    stage_next_lead:
+      "Наша наступна 3D-мобільна гра вже народжується у стінах ArtMind Games. Свіжі механіки, відточена фізика й новий азарт — подробиці розкриємо згодом.",
     studio_trust_1: "3D Mobile First",
     studio_trust_2: "Плавні 60 FPS",
-    studio_trust_3: "Разом зі спільнотою",
-    studio_live_badge: "Активна студія",
-    metric_1: "3D-фізика",
-    metric_2: "Плавний ритм",
-    metric_3: "Google Play",
+    studio_cta_press: "Press Kit",
     spotlight_label: "Флагманський реліз • Android",
     games_kicker: "Наші ігри",
-    games_title: "Портфоліо студії",
+    games_title: "Ігри ArtMind Games",
     games_lead: "Кожна гра створена для швидких сесій, приємної 3D-фізики та азартних змагань.",
+    view_all_games: "Усі ігри →",
+    view_all_news: "Усі новини →",
+    view_help_center: "Центр підтримки →",
+    read_more: "Читати далі →",
     game1_status: "Вже доступна",
     game1_desc:
       "Динамічний 3D-піклбол 1 на 1 із реалістичною фізикою м’яча й ракетки, правилами Kitchen Zone, апгрейдами та хмарними збереженнями Google Play.",
@@ -243,6 +298,48 @@ const TRANSLATIONS = {
     game2_desc:
       "У стінах ArtMind Games вже народжується дещо нове. Свіжі механіки й новий драйв — подробиці поки тримаємо в секреті.",
     game2_tag: "Незабаром • Слідкуйте за новинами",
+    // Inner Page Banners & Filters
+    games_page_title: "Наші ігри",
+    games_page_lead:
+      "Драйвові 3D-мобільні ігри від ArtMind Games — легко почати за секунди, цікаво майструвати сезонами.",
+    filter_all: "Усі ігри",
+    filter_all_news: "Усі записи",
+    news_page_title: "Новини та девлог",
+    news_page_lead:
+      "Анонси студії, оновлення ігор, покращення фізики та новини розробки ArtMind Games.",
+    news_cat_studio: "Студія",
+    news_cat_tech: "Хмара й технології",
+    news0_title: "Ласкаво просимо на artmind.games",
+    news0_excerpt:
+      "Наш офіційний домен запрацював: окремі портали ігор, інтерактивна лабораторія корту Pickleball, Press Kit і центр підтримки.",
+    news0_body1:
+      "ArtMind Games отримала власний офіційний дім на artmind.games. Тут зібрані окремі портали для кожної гри, інтерактивна лабораторія корту для Pickleball Rivals, Press Kit для творців контенту та повноцінний центр підтримки.",
+    news0_body2:
+      "Поки ми розвиваємо Pickleball Rivals і працюємо над Проєктом #02, цей розділ стане головним місцем для патчноутів, новин спільноти та анонсів.",
+    news_cloud_extra:
+      'Хмарне збереження є повністю добровільним і використовує приватний контейнер Google Play Games. Потрібна допомога з переносом на новий телефон? Завітайте на сторінку <a href="support.html">Підтримки гравців</a>.',
+    news_paddle_extra:
+      "Любите тонкий контроль біля сітки короткими дінками чи потужні драйви із задньої лінії? Прокачування ракеток дозволяє підлаштувати стиль гри під високі ліги.",
+    news_physics_extra:
+      'Хочете відточити таймінг? Спробуйте наш <a href="pickleball-rivals.html#court-guide">Інтерактивний гід по корту й свайпах</a>, щоб побачити, як короткий свайп знімає пресинг і готує фінішний драйв.',
+    about_page_title: "Про ArtMind Games",
+    about_page_lead:
+      "Незалежна студія мобільних ігор, зосереджена на відчутті керування, чіткій 3D-фізиці та відкритому діалозі зі спільнотою.",
+    home_studio_desc:
+      "ArtMind Games — незалежна мобільна студія, що робить ставку на чітку 3D-фізику, чутливі свайпи, стабільні 60 FPS і пряме спілкування з гравцями.",
+    cta_about_studio: "Про студію ArtMind",
+    about_press_desc:
+      "Журналісти, блогери й партнери можуть завантажити логотипи, іконки у високій якості, арт та факт-лист у нашому Press Kit.",
+    about_press_btn: "Відкрити Press Kit",
+    support_page_title: "Підтримка гравців",
+    support_page_lead:
+      "Потрібна допомога з хмарними збереженнями, переходом на новий смартфон, приватністю чи багами? Ми на зв’язку.",
+    supp_direct_kicker: "Пряма пошта",
+    supp_fast_kicker: "Найшвидші відповіді",
+    supp_email_btn: "Написати на пошту",
+    supp_legal_title: "Приватність, видалення даних та умови",
+    supp_legal_desc:
+      "Дізнайтеся, як ArtMind Games працює з хмарними сейвами Google Play Games, аналітикою, рекламою та як видалити дані.",
     values_kicker: "Наш підхід",
     values_title: "Ігри, які приємно відчувати в руках",
     values_lead: "Ми робимо ставку на чутливе керування, чисту 3D-картинку та оновлення за відгуками гравців.",
@@ -257,24 +354,20 @@ const TRANSLATIONS = {
       "Ми напряму спілкуємося зі спільнотою в Discord, читаємо кожен відгук і регулярно випускаємо оновлення.",
     studio_news_kicker: "Новини студії",
     studio_news_title: "Останні оновлення ArtMind Games",
-    studio_news_lead: "Свіжі релізи, технічні апдейти та покращення наших ігор.",
-    comm_kicker: "Зв’язок",
-    comm_section_title: "Спільнота, преса й підтримка",
+    studio_news_lead: "Патчноути, технічні апдейти та анонси студії.",
+    comm_kicker: "Спільнота",
+    comm_section_title: "Спільнота, преса й партнерство",
     comm_title: "Спільнота в Discord",
     comm_desc:
       "Спілкуйтеся з іншими гравцями, діліться моментами з матчів, повідомляйте про баги та дізнавайтеся про оновлення першими.",
     comm_cta: "Відкрити Discord",
-    supp_title: "Підтримка гравців",
+    supp_title: "Зв’язок із підтримкою",
     supp_desc:
       'Потрібна допомога з нашими іграми, хмарними сейвами, покупками або приватністю? Пишіть нам на <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a>.',
     copy_email: "Копіювати email",
     copied_email: "Скопійовано!",
-    press_card_title: "Преса та документи",
-    press_card_desc:
-      'Завантажуйте офіційні логотипи й матеріали в нашому <a href="press.html">Press Kit</a> або переглядайте <a href="privacy-policy.html">Політику конфіденційності</a> та <a href="terms.html">Умови використання</a>.',
-    // Pickleball Rivals Game Page
-    back_studio: "← На головну ArtMind Games",
-    pb_eyebrow: "ArtMind Games • Офіційна сторінка гри",
+    // Pickleball Rivals Game Portal
+    pb_eyebrow: "ArtMind Games • Офіційний портал гри",
     pb_lead:
       "<strong>Pickleball Rivals</strong> — це динамічна 3D-гра про піклбол від <strong>ArtMind Games</strong>. Виходьте на корт у матчах 1 на 1 з реалістичною фізикою м’яча й ракетки, справжніми правилами зони кухні, прокачуванням спорядження та світовими лігами на Android.",
     cta_play: "Завантажити в Google Play",
@@ -389,8 +482,14 @@ const TRANSLATIONS = {
     faq5_q: "Знайшли баг або маєте ідею для гри?",
     faq5_a:
       'Заходьте у нашу <a href="https://discord.gg/FdktCCqcqU" target="_blank" rel="noopener noreferrer">спільноту в Discord</a> або пишіть на <a href="mailto:artmindgames@gmail.com">artmindgames@gmail.com</a> — ми читаємо кожне повідомлення й регулярно випускаємо фікси.',
+    // Footer
+    footer_tagline:
+      "Незалежна студія мобільних ігор, що створює динамічні 3D-спортивні ігри для гравців у всьому світі.",
+    footer_col_explore: "Студія",
+    footer_col_games: "Ігри",
+    footer_col_legal: "Підтримка та документи",
     footer_copy: "© 2027 ArtMind Games. Усі права захищено.",
-    footer_home: "Головна студії",
+    footer_home: "Головна",
     footer_press: "Press Kit",
     footer_terms: "Умови використання",
   },
@@ -409,7 +508,7 @@ async function copyToClipboard(text) {
       return true;
     }
   } catch {
-    // Fallback below
+    // Fallback
   }
   const tmp = document.createElement("textarea");
   tmp.value = text;
@@ -441,10 +540,9 @@ function applyLanguage(lang) {
   document.documentElement.lang = currentLang;
 
   const pageType = document.body.getAttribute("data-page");
-  if (pageType === "studio" && dict.title_studio) {
-    document.title = dict.title_studio;
-  } else if (pageType === "pickleball" && dict.title_pickleball) {
-    document.title = dict.title_pickleball;
+  const titleKey = pageType ? `title_${pageType}` : "";
+  if (titleKey && dict[titleKey]) {
+    document.title = dict[titleKey];
   }
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -468,7 +566,7 @@ function applyLanguage(lang) {
   try {
     localStorage.setItem("artmind_lang", currentLang);
   } catch {
-    // Ignore storage restriction
+    // Ignore
   }
 }
 
@@ -486,7 +584,7 @@ function initLanguageSwitcher() {
       applyLanguage(saved);
     }
   } catch {
-    // Ignore storage restriction
+    // Ignore
   }
 }
 
@@ -512,9 +610,52 @@ function initMobileNav() {
   });
 }
 
+function initStudioStage() {
+  const buttons = document.querySelectorAll("[data-stage-btn]");
+  const slides = document.querySelectorAll("[data-stage-slide]");
+  if (!buttons.length || !slides.length) return;
+
+  const activate = (id) => {
+    buttons.forEach((b) => {
+      const active = b.getAttribute("data-stage-btn") === id;
+      b.classList.toggle("is-active", active);
+      b.setAttribute("aria-selected", String(active));
+    });
+    slides.forEach((s) => {
+      s.classList.toggle("is-active", s.getAttribute("data-stage-slide") === id);
+    });
+  };
+
+  buttons.forEach((b) => {
+    b.addEventListener("click", () => activate(b.getAttribute("data-stage-btn")));
+  });
+}
+
+function initFilters() {
+  document.querySelectorAll("[data-filter-group]").forEach((bar) => {
+    const pills = bar.querySelectorAll("[data-filter]");
+    const items = document.querySelectorAll("[data-filter-item]");
+    if (!pills.length || !items.length) return;
+
+    pills.forEach((pill) => {
+      pill.addEventListener("click", () => {
+        const value = pill.getAttribute("data-filter");
+        pills.forEach((p) => p.classList.toggle("is-active", p === pill));
+        items.forEach((item) => {
+          const tags = (item.getAttribute("data-filter-item") || "").split(/\s+/);
+          const show = value === "all" || tags.includes(value);
+          item.classList.toggle("is-filtered-out", !show);
+          if (show) item.classList.add("is-visible");
+        });
+      });
+    });
+  });
+}
+
 function initScrollChrome() {
   const header = document.getElementById("site-header");
   const backBtn = document.getElementById("back-to-top");
+  const mobilePlayBar = document.getElementById("mobile-play-bar");
   const supportsCssTimeline = CSS.supports?.("animation-timeline", "scroll()") ?? false;
 
   let ticking = false;
@@ -523,6 +664,7 @@ function initScrollChrome() {
     const y = window.scrollY;
     header?.classList.toggle("is-scrolled", y > 24);
     backBtn?.classList.toggle("is-shown", y > 360);
+    mobilePlayBar?.classList.toggle("is-shown", y > 480);
 
     if (!supportsCssTimeline) {
       const max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
@@ -548,37 +690,33 @@ function initScrollChrome() {
 }
 
 function initScrollReveal() {
-  const nodes = document.querySelectorAll("[data-reveal]");
-  if (reduceMotion || !("IntersectionObserver" in window) || !nodes.length) return;
+  const items = document.querySelectorAll("[data-animate]");
+  if (reduceMotion || !("IntersectionObserver" in window) || !items.length) return;
 
   document.documentElement.classList.add("js-reveal");
 
-  nodes.forEach((section) => {
-    section.querySelectorAll("[data-stagger]").forEach((child, idx) => {
-      child.style.setProperty("--stagger-delay", `${Math.min(idx * 85, 340)}ms`);
-    });
-  });
-
   const observer = new IntersectionObserver(
     (entries) => {
+      let batchIdx = 0;
       for (const entry of entries) {
         if (entry.isIntersecting) {
+          entry.target.style.setProperty("--stagger-delay", `${Math.min(batchIdx * 65, 220)}ms`);
           entry.target.classList.add("is-visible");
           observer.unobserve(entry.target);
+          batchIdx++;
         }
       }
     },
-    { threshold: 0.08, rootMargin: "0px 0px -36px 0px" }
+    { threshold: 0.01, rootMargin: "0px 0px 80px 0px" }
   );
 
-  nodes.forEach((n) => observer.observe(n));
+  items.forEach((el) => observer.observe(el));
 }
 
 function initInteractiveMotion() {
   const finePointer = window.matchMedia?.("(hover: hover) and (pointer: fine)").matches ?? false;
   if (reduceMotion || !finePointer) return;
 
-  // Specular pointer-tracked spotlight on cards
   document.querySelectorAll(".spotlight-card").forEach((card) => {
     let rafId = 0;
     card.addEventListener("pointermove", (e) => {
@@ -592,7 +730,6 @@ function initInteractiveMotion() {
     });
   });
 
-  // Subtle GPU-composited 3D perspective tilt on hero frames
   document.querySelectorAll("[data-tilt]").forEach((el) => {
     let rafId = 0;
     el.addEventListener("pointermove", (e) => {
@@ -602,7 +739,7 @@ function initInteractiveMotion() {
         const rect = el.getBoundingClientRect();
         const px = (e.clientX - rect.left) / rect.width - 0.5;
         const py = (e.clientY - rect.top) / rect.height - 0.5;
-        el.style.transform = `perspective(960px) rotateX(${(-py * 5.5).toFixed(2)}deg) rotateY(${(px * 6.5).toFixed(2)}deg)`;
+        el.style.transform = `perspective(960px) rotateX(${(-py * 5).toFixed(2)}deg) rotateY(${(px * 6).toFixed(2)}deg)`;
       });
     });
     el.addEventListener("pointerleave", () => {
@@ -623,7 +760,7 @@ function initHeroCanvas() {
   if (!ctx) return;
 
   const isCourt = canvas.dataset.theme === "court";
-  const count = window.innerWidth < 768 ? 12 : 22;
+  const count = window.innerWidth < 768 ? 10 : 20;
   let width = 0;
   let height = 0;
   let running = false;
@@ -632,9 +769,9 @@ function initHeroCanvas() {
   const particles = Array.from({ length: count }, (_, i) => ({
     x: Math.random(),
     y: Math.random(),
-    vx: (Math.random() - 0.5) * 0.00038,
-    vy: (Math.random() - 0.5) * 0.00038,
-    r: 1.4 + (i % 3) * 0.8,
+    vx: (Math.random() - 0.5) * 0.00035,
+    vy: (Math.random() - 0.5) * 0.00035,
+    r: 1.4 + (i % 3) * 0.7,
     hue: i % 3 === 0 ? "163, 230, 53" : i % 3 === 1 ? "45, 212, 191" : "253, 224, 71",
   }));
 
@@ -652,7 +789,7 @@ function initHeroCanvas() {
     if (!running) return;
     ctx.clearRect(0, 0, width, height);
 
-    const maxDist = isCourt ? 135 : 150;
+    const maxDist = isCourt ? 130 : 145;
     const maxDistSq = maxDist * maxDist;
 
     for (let i = 0; i < particles.length; i++) {
@@ -671,7 +808,7 @@ function initHeroCanvas() {
         const dy = py - q.y * height;
         const dSq = dx * dx + dy * dy;
         if (dSq < maxDistSq) {
-          const alpha = (1 - dSq / maxDistSq) * 0.14;
+          const alpha = (1 - dSq / maxDistSq) * 0.13;
           ctx.strokeStyle = isCourt ? `rgba(45, 212, 191, ${alpha})` : `rgba(163, 230, 53, ${alpha})`;
           ctx.lineWidth = 1;
           ctx.beginPath();
@@ -681,7 +818,7 @@ function initHeroCanvas() {
         }
       }
 
-      ctx.fillStyle = `rgba(${p.hue}, 0.55)`;
+      ctx.fillStyle = `rgba(${p.hue}, 0.5)`;
       ctx.beginPath();
       ctx.arc(px, py, p.r, 0, Math.PI * 2);
       ctx.fill();
@@ -820,7 +957,6 @@ function initInteractiveCourt() {
     const cfg = SHOTS[activeShot];
     const elapsed = (ts - startTs) % (cfg.duration + 420);
     const rawT = Math.min(1, elapsed / cfg.duration);
-    // Smooth ease-out ball travel
     const t = 1 - Math.pow(1 - rawT, 1.55);
     const mt = 1 - t;
 
@@ -865,7 +1001,6 @@ function initInteractiveCourt() {
 }
 
 function initActions() {
-  // Share button
   const shareBtn = document.getElementById("share-btn");
   if (shareBtn) {
     let timer = 0;
@@ -901,7 +1036,6 @@ function initActions() {
     });
   }
 
-  // Copy email button
   const copyBtn = document.getElementById("copy-email-btn");
   if (copyBtn) {
     let timer = 0;
@@ -922,7 +1056,6 @@ function initActions() {
     });
   }
 
-  // Press Kit copy blurb buttons
   document.querySelectorAll("[data-copy-text]").forEach((btn) => {
     let timer = 0;
     const origLabel = btn.textContent.trim();
@@ -944,6 +1077,8 @@ function initActions() {
 
 initLanguageSwitcher();
 initMobileNav();
+initStudioStage();
+initFilters();
 initScrollChrome();
 initScrollReveal();
 initInteractiveMotion();
