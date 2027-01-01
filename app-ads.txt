@@ -247,7 +247,8 @@ xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
 
-# BIGO Ads, app 11898516 (BIGO Dashboard > Inventory > APP-ads.txt, 2026-11-17)
+# BIGO Ads, app 11898516 (BIGO Dashboard > Inventory > APP-ads.txt, updated 2027-01-01 for artmind.games)
+bigo.sg, 5oxvvmwbdc, DIRECT
 bigo.sg, c9mem7bfd7, DIRECT
 
 # BIGO Ads authorized sellers (lines already listed above are not repeated)
@@ -962,3 +963,13 @@ vdo.ai, 20154, RESELLER
 e-planning.net, aaa40d23477b9b02, RESELLER, c1ba615865ed87b2
 improvedigital.com, 3101, RESELLER
 loopme.com, 22655, RESELLER, 6c8d5f95897a5a3b
+
+# Meta Audience Network (ArtMind Games, Pickleball Rivals Android 1152544530981792)
+facebook.com, 1152544530981792, DIRECT, c3e20eee3f780d68
+facebook.com, 3111730528925160, DIRECT, c3e20eee3f780d68
+
+# Additional authorized resellers restored from commit e8d388d
+triplelift.com, 14800, RESELLER
+themediagrid.com, DQ6AMB, RESELLER, 35d5010d7789b49d
+themediagrid.com, MRPYL1, RESELLER, 9fac4a4a87c2a44f
+adform.com, 2664, RESELLER
