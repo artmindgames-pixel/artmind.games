@@ -1,7 +1,7 @@
 # app-ads.txt - ArtMind games (Pickleball Rivals - 3D Sports!)
-# Developer website: https://artmindgames-pixel.github.io
+# Developer website: https://artmind.games
 
-OWNERDOMAIN=artmindgames-pixel.github.io
+OWNERDOMAIN=artmind.games
 
 # Google AdMob
 google.com, pub-4571612795254116, DIRECT, f08c47fec0942fa0
@@ -926,49 +926,3 @@ triplelift.com, 14919, RESELLER, 6c33edb13117fd86
 rubiconproject.com, 27945, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 28945, RESELLER, 0bfd66d529a55807
 toponad.com, 16aec6880be2e7, RESELLER
-
-# Meta Audience Network (ArtMind Games, Pickleball Rivals Android 1152544530981792, added 2026-12-31)
-facebook.com, 1152544530981792, DIRECT, c3e20eee3f780d68
-facebook.com, 3111730528925160, DIRECT, c3e20eee3f780d68
-
-# BIGO Ads update (app 11898516, missing lines added 2026-12-31)
-bigo.sg, rajryttdtc, DIRECT
-pubmatic.com, 164524, RESELLER, 5d62403b186f2ace
-themediagrid.com, 328HRE, RESELLER, 9fac4a4a87c2a44f
-anzu.io, 6b0c1f154ccbca1ee9632167, RESELLER
-pubnative.net, 1018531, RESELLER, d641df8625486a7b
-rubiconproject.com, 24956, RESELLER, 0bfd66d529a55807
-richaudience.com, Qq0yB8YjBj, RESELLER
-genieesspv.jp, s39, RESELLER
-pubnative.net, 1009429, RESELLER, d641df8625486a7b
-adingo.jp, 34964, RESELLER
-vdo.ai, 20154, RESELLER
-sharethrough.com, 4782, RESELLER, d53b998a7bd4ecd2
-sharethrough.com, 5407, RESELLER, 060d053dcf45cbf3
-appnexus.com, 18183, RESELLER, f5ab79cb980f11d1
-thegermanemedia.com, 1057, RESELLER
-smaato.com, 1100060686, RESELLER, 07bcf65f187117b4
-truvid.com, 2831, RESELLER
-sharethrough.com, 6058, RESELLER, 060d053dcf45cbf3
-genieesspv.jp, s29, RESELLER
-e-planning.net, aaa40d23477b9b02, RESELLER, c1ba615865ed87b2
-datacygnal.io, 15361540, RESELLER
-triplelift.com, 14928, RESELLER, 6c33edb13117fd86
-improvedigital.com, 3101, RESELLER
-triplelift.com, 14928-EB, RESELLER, 6c33edb13117fd86
-pubnative.net, 1018439, RESELLER, d641df8625486a7b
-smaato.com, 1100054466, RESELLER, 07bcf65f187117b4
-multibrain.tech, 20888, RESELLER
-shinka.io, 1000065, RESELLER
-triplelift.com, 14860, RESELLER, 6c33edb13117fd86
-pubnative.net, 1018435, RESELLER, d641df8625486a7b
-qntv.io, 72910907, RESELLER
-smaato.com, 1100060389, RESELLER, 07bcf65f187117b4
-global.e.mi.com, 441, RESELLER
-loopme.com, 22655, reseller, 6c8d5f95897a5a3b
-pubx.ai, 135799867273079, RESELLER
-rubiconproject.com, 27136, RESELLER, 0bfd66d529a55807
-triplelift.com, 14800, RESELLER
-themediagrid.com, DQ6AMB, RESELLER, 35d5010d7789b49d
-themediagrid.com, MRPYL1, RESELLER, 9fac4a4a87c2a44f
-adform.com, 2664, RESELLER

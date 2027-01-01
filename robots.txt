@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://artmindgames-pixel.github.io/sitemap.xml
+Sitemap: https://artmind.games/sitemap.xml

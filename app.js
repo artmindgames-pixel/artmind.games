@@ -701,7 +701,7 @@
       const shareData = {
         title: "Pickleball Rivals - 3D Sports! | ArtMind Games",
         text: "Play fast-paced 1v1 3D pickleball matches on Android!",
-        url: "https://artmindgames-pixel.github.io/",
+        url: "https://artmind.games/",
       };
 
       if (navigator.share) {
