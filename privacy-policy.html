@@ -8,7 +8,7 @@
     name="description"
     content="Privacy Policy for the mobile game Pickleball Rivals - 3D Sports! (com.ArtMindGames.Pickleball) by Mykola Fedorenko (ArtMind Games)."
   />
-  <meta name="theme-color" content="#070b12" />
+  <meta name="theme-color" content="#050911" />
   <link rel="canonical" href="https://artmind.games/privacy-policy.html" />
   <meta property="og:type" content="article" />
   <meta property="og:url" content="https://artmind.games/privacy-policy.html" />
@@ -25,17 +25,22 @@
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
-  <header class="site-header">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a class="brand" href="./" aria-label="ArtMind Games Home">
-        <img class="brand-logo" src="artmind-logo.png" alt="ArtMind Games logo" />
+        <picture>
+          <source srcset="artmind-logo-sm.webp" type="image/webp" />
+          <img class="brand-logo" src="artmind-logo.png" alt="ArtMind Games logo" width="56" height="34" decoding="async" />
+        </picture>
         <span class="brand-sub">Games</span>
       </a>
       <nav id="main-nav" class="nav" aria-label="Main navigation">
-        <a href="./">Home</a>
+        <a href="./">Studio</a>
+        <a href="pickleball-rivals.html">Pickleball Rivals</a>
         <a href="press.html">Press Kit</a>
         <a class="active" href="privacy-policy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
@@ -590,11 +595,15 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="artmind-logo.png" alt="ArtMind Games" />
-        <p class="footer-copy">Pickleball Rivals &mdash; Mykola Fedorenko (ArtMind Games)</p>
+        <picture>
+          <source srcset="artmind-logo-sm.webp" type="image/webp" />
+          <img src="artmind-logo.png" alt="ArtMind Games" width="46" height="28" loading="lazy" decoding="async" />
+        </picture>
+        <p class="footer-copy">&copy; 2027 ArtMind Games. All rights reserved.</p>
       </div>
       <div class="footer-links">
-        <a href="./">Home</a>
+        <a href="./">Studio</a>
+        <a href="pickleball-rivals.html">Pickleball Rivals</a>
         <a href="press.html">Press Kit</a>
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms.html">Terms of Service</a>
@@ -609,6 +618,6 @@
     </svg>
   </button>
 
-  <script src="app.js?v=4" defer></script>
+  <script type="module" src="app.js?v=6"></script>
 </body>
 </html>
